@@ -1,0 +1,404 @@
+[
+  {
+    "id": "jakartaresearch/google-play-review",
+    "rev": {
+      "main_sha": "4030949b0360722d8853eb01d407393de0b40bad",
+      "parquet_branch_sha": "23eec8c26ee1033bc4079d102f84942ed2da5e58",
+      "last_modified": "2022-08-06T16:24:49.000Z"
+    },
+    "config": "default",
+    "cols": [
+      "text"
+    ],
+    "label": "label",
+    "split": "validation",
+    "ntr": 7028,
+    "nte": 3012,
+    "old_f1": 0.852562728708753,
+    "old_fixed": 0.8507105293244657,
+    "old_near": 1085,
+    "old_twins": 2305,
+    "old_removal": [
+      -0.0010208141410802288,
+      -0.0062807589234045915,
+      0.005040408751677363
+    ],
+    "old_fixed_ci": [
+      -0.002127125985043273,
+      -0.008467908012987519,
+      0.003514991135605158
+    ],
+    "bert": [
+      {
+        "dataset": "jakartaresearch/google-play-review",
+        "revision": "4030949b0360722d8853eb01d407393de0b40bad",
+        "seed": 1,
+        "model": "indobenchmark/indobert-base-p1",
+        "train_n": 4000,
+        "test_n": 2000,
+        "epochs": 2,
+        "maxlen": 64,
+        "near_share": 0.3575,
+        "n_near": 715,
+        "f1_all": 0.8789530294863748,
+        "acc_all": 0.9365,
+        "f1_fixed_test_train_without_twins": 0.8858683836086247,
+        "f1_without_near": 0.8766362601308335,
+        "removal_delta_ci": [
+          -0.002243195331200327,
+          -0.008081962265554141,
+          0.0041643807705786925
+        ],
+        "acc_near_only": 0.9818181818181818,
+        "fixed_test_delta_ci": [
+          0.007174276677267184,
+          -0.003646024949767032,
+          0.018643773828301253
+        ]
+      },
+      {
+        "dataset": "jakartaresearch/google-play-review",
+        "revision": "4030949b0360722d8853eb01d407393de0b40bad",
+        "seed": 2,
+        "model": "indobenchmark/indobert-base-p1",
+        "train_n": 4000,
+        "test_n": 2000,
+        "epochs": 2,
+        "maxlen": 64,
+        "near_share": 0.3575,
+        "n_near": 715,
+        "f1_all": 0.8787881119997845,
+        "acc_all": 0.937,
+        "f1_fixed_test_train_without_twins": 0.8838712379516409,
+        "f1_without_near": 0.87672353998409,
+        "removal_delta_ci": [
+          -0.0019884181152710016,
+          -0.007851279900094698,
+          0.004841862307824536
+        ],
+        "acc_near_only": 0.9818181818181818,
+        "fixed_test_delta_ci": [
+          0.005496481743007202,
+          -0.0075654918243398955,
+          0.017845333682264646
+        ]
+      },
+      {
+        "dataset": "jakartaresearch/google-play-review",
+        "revision": "4030949b0360722d8853eb01d407393de0b40bad",
+        "seed": 3,
+        "model": "indobenchmark/indobert-base-p1",
+        "train_n": 4000,
+        "test_n": 2000,
+        "epochs": 2,
+        "maxlen": 64,
+        "near_share": 0.3575,
+        "n_near": 715,
+        "f1_all": 0.8779887355742095,
+        "acc_all": 0.9365,
+        "f1_fixed_test_train_without_twins": 0.8773689071240585,
+        "f1_without_near": 0.87577760893309,
+        "removal_delta_ci": [
+          -0.002134494895669236,
+          -0.008218205997928867,
+          0.005037637561541293
+        ],
+        "acc_near_only": 0.9818181818181818,
+        "fixed_test_delta_ci": [
+          -0.0007312686506785543,
+          -0.015758429060879296,
+          0.013558080203331097
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jakartaresearch/indonews",
+    "rev": {
+      "main_sha": "d628ab354f86c439b1eb1db39b3dc6cde6497346",
+      "parquet_branch_sha": "9d3018b6516d220452d914b1cd0f13ba67717d0e",
+      "last_modified": "2022-08-07T04:27:54.000Z"
+    },
+    "config": "default",
+    "cols": [
+      "text"
+    ],
+    "label": "label",
+    "split": "validation",
+    "ntr": 6127,
+    "nte": 2627,
+    "old_f1": 0.9153977111710679,
+    "old_fixed": 0.9123604368167666,
+    "old_near": 130,
+    "old_twins": 257,
+    "old_removal": [
+      0.005193747255552608,
+      0.001547445959855262,
+      0.009162121773779928
+    ],
+    "old_fixed_ci": [
+      -0.002950632418460476,
+      -0.012618487811933539,
+      0.0071024967203896705
+    ],
+    "bert": []
+  },
+  {
+    "id": "intanm/indonesian-financial-topic-classification-dataset",
+    "rev": {
+      "main_sha": "e67cfa22cd47af4101ced3104b9e0bad3dd59bc7",
+      "parquet_branch_sha": "a201735d0338a746e939f8fb83f3edd72d9c7572",
+      "last_modified": "2023-11-19T02:06:07.000Z"
+    },
+    "config": "default",
+    "cols": [
+      "text"
+    ],
+    "label": "label",
+    "split": "test",
+    "ntr": 11893,
+    "nte": 5097,
+    "old_f1": 0.791491562789078,
+    "old_fixed": 0.7136987491512943,
+    "old_near": 839,
+    "old_twins": 1048,
+    "old_removal": [
+      -0.04990159780581644,
+      -0.06218665583818658,
+      -0.04064935258165087
+    ],
+    "old_fixed_ci": [
+      -0.07890618129824914,
+      -0.09957235781878303,
+      -0.05704885399647324
+    ],
+    "bert": [
+      {
+        "dataset": "intanm/indonesian-financial-topic-classification-dataset",
+        "revision": "e67cfa22cd47af4101ced3104b9e0bad3dd59bc7",
+        "seed": 1,
+        "model": "indobenchmark/indobert-base-p1",
+        "train_n": 4000,
+        "test_n": 2000,
+        "epochs": 2,
+        "maxlen": 64,
+        "near_share": 0.1745,
+        "n_near": 349,
+        "f1_all": 0.6940547837519813,
+        "acc_all": 0.815,
+        "f1_fixed_test_train_without_twins": 0.7106367995408017,
+        "f1_without_near": 0.6809534968725484,
+        "removal_delta_ci": [
+          -0.013313279128543241,
+          -0.02285689574309171,
+          -0.00453064275856682
+        ],
+        "acc_near_only": 0.839541547277937,
+        "fixed_test_delta_ci": [
+          0.016065076223571836,
+          -0.011458444791046666,
+          0.0437456375651143
+        ]
+      },
+      {
+        "dataset": "intanm/indonesian-financial-topic-classification-dataset",
+        "revision": "e67cfa22cd47af4101ced3104b9e0bad3dd59bc7",
+        "seed": 2,
+        "model": "indobenchmark/indobert-base-p1",
+        "train_n": 4000,
+        "test_n": 2000,
+        "epochs": 2,
+        "maxlen": 64,
+        "near_share": 0.1745,
+        "n_near": 349,
+        "f1_all": 0.7040480494740617,
+        "acc_all": 0.8215,
+        "f1_fixed_test_train_without_twins": 0.7381236236977099,
+        "f1_without_near": 0.6945423897554927,
+        "removal_delta_ci": [
+          -0.009666233965278248,
+          -0.018744617293579867,
+          -0.001184297718636084
+        ],
+        "acc_near_only": 0.8538681948424068,
+        "fixed_test_delta_ci": [
+          0.032496291142064385,
+          0.0062987480333953775,
+          0.05522244675556531
+        ]
+      },
+      {
+        "dataset": "intanm/indonesian-financial-topic-classification-dataset",
+        "revision": "e67cfa22cd47af4101ced3104b9e0bad3dd59bc7",
+        "seed": 3,
+        "model": "indobenchmark/indobert-base-p1",
+        "train_n": 4000,
+        "test_n": 2000,
+        "epochs": 2,
+        "maxlen": 64,
+        "near_share": 0.1745,
+        "n_near": 349,
+        "f1_all": 0.6746919275438285,
+        "acc_all": 0.8085,
+        "f1_fixed_test_train_without_twins": 0.7093588696822519,
+        "f1_without_near": 0.6670386797513231,
+        "removal_delta_ci": [
+          -0.007916850248876183,
+          -0.019497474448208606,
+          0.002020856037706938
+        ],
+        "acc_near_only": 0.828080229226361,
+        "fixed_test_delta_ci": [
+          0.0330282317304256,
+          0.0028461410866162393,
+          0.060627414164070734
+        ]
+      }
+    ]
+  },
+  {
+    "id": "muhammadravi251001/tydiqaid-nli",
+    "rev": {
+      "main_sha": "7088a128d5122910560ab1d3aeacf5b0f8c95b1b",
+      "parquet_branch_sha": "e417216d474e5155874b1f8d14036fb11130abfa",
+      "last_modified": "2024-05-16T08:13:42.000Z"
+    },
+    "config": "default",
+    "cols": [
+      "premise",
+      "hypothesis"
+    ],
+    "label": "label",
+    "split": "test",
+    "ntr": 9694,
+    "nte": 1710,
+    "old_f1": 0.6332127894020777,
+    "old_fixed": 0.5952280613417691,
+    "old_near": 610,
+    "old_twins": 1192,
+    "old_removal": [
+      -0.042520684306461616,
+      -0.05971941561111078,
+      -0.024498668512396408
+    ],
+    "old_fixed_ci": [
+      -0.037899936946669134,
+      -0.053868576612810616,
+      -0.021639584454178996
+    ],
+    "bert": []
+  },
+  {
+    "id": "KidzRizal/twitter-sentiment-analysis",
+    "rev": {
+      "main_sha": "db6526982cc2b6b910c6811aaf8214335b8c176e",
+      "parquet_branch_sha": "2dd85fbfe3013a022001e478de545823e389821d",
+      "last_modified": "2025-05-18T18:20:06.000Z"
+    },
+    "config": "default",
+    "cols": [
+      "original_text"
+    ],
+    "label": "sentiment",
+    "split": "test",
+    "ntr": 8030,
+    "nte": 2008,
+    "old_f1": 0.7465864833823025,
+    "old_fixed": 0.730865864900208,
+    "old_near": 262,
+    "old_twins": 613,
+    "old_removal": [
+      -0.03652836315446453,
+      -0.04193296755890795,
+      -0.03053419714288421
+    ],
+    "old_fixed_ci": [
+      -0.015711735115963136,
+      -0.023873757264439507,
+      -0.007694781553818393
+    ],
+    "bert": [
+      {
+        "dataset": "KidzRizal/twitter-sentiment-analysis",
+        "revision": "db6526982cc2b6b910c6811aaf8214335b8c176e",
+        "seed": 1,
+        "model": "indobenchmark/indobert-base-p1",
+        "train_n": 4000,
+        "test_n": 2000,
+        "epochs": 2,
+        "maxlen": 64,
+        "near_share": 0.131,
+        "n_near": 262,
+        "f1_all": 0.784347218777051,
+        "acc_all": 0.7865,
+        "f1_fixed_test_train_without_twins": 0.7647968174426193,
+        "f1_without_near": 0.7628941055501975,
+        "removal_delta_ci": [
+          -0.02142309288281344,
+          -0.027066740040088084,
+          -0.016200531823072135
+        ],
+        "acc_near_only": 0.9236641221374046,
+        "fixed_test_delta_ci": [
+          -0.019447678714077387,
+          -0.034572675927919454,
+          -0.0038593021836001665
+        ]
+      },
+      {
+        "dataset": "KidzRizal/twitter-sentiment-analysis",
+        "revision": "db6526982cc2b6b910c6811aaf8214335b8c176e",
+        "seed": 2,
+        "model": "indobenchmark/indobert-base-p1",
+        "train_n": 4000,
+        "test_n": 2000,
+        "epochs": 2,
+        "maxlen": 64,
+        "near_share": 0.131,
+        "n_near": 262,
+        "f1_all": 0.7877604272078068,
+        "acc_all": 0.7905,
+        "f1_fixed_test_train_without_twins": 0.7729427308800892,
+        "f1_without_near": 0.7645779375094267,
+        "removal_delta_ci": [
+          -0.023027760156084723,
+          -0.028325080141862254,
+          -0.017810386983120954
+        ],
+        "acc_near_only": 0.9389312977099237,
+        "fixed_test_delta_ci": [
+          -0.015240934606654453,
+          -0.033042996602502706,
+          0.002341563791697615
+        ]
+      },
+      {
+        "dataset": "KidzRizal/twitter-sentiment-analysis",
+        "revision": "db6526982cc2b6b910c6811aaf8214335b8c176e",
+        "seed": 3,
+        "model": "indobenchmark/indobert-base-p1",
+        "train_n": 4000,
+        "test_n": 2000,
+        "epochs": 2,
+        "maxlen": 64,
+        "near_share": 0.131,
+        "n_near": 262,
+        "f1_all": 0.7785575714356527,
+        "acc_all": 0.781,
+        "f1_fixed_test_train_without_twins": 0.7778702200962417,
+        "f1_without_near": 0.758284400474485,
+        "removal_delta_ci": [
+          -0.020523742242076003,
+          -0.026607812219923494,
+          -0.01444867017050338
+        ],
+        "acc_near_only": 0.9083969465648855,
+        "fixed_test_delta_ci": [
+          -0.0008481400871135417,
+          -0.015817320583545555,
+          0.015133834043240644
+        ]
+      }
+    ]
+  }
+]

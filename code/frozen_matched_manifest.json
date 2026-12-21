@@ -1,0 +1,169 @@
+{
+  "model": "indobenchmark/indobert-base-p1",
+  "model_revision": "7270394e53843b37dbccc5788a0001bb2ce8f469",
+  "dataset_count": 3,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "model_fits": 18,
+  "datasets": {
+    "jakartaresearch/google-play-review": {
+      "parquet_revision": "23eec8c26ee1033bc4079d102f84942ed2da5e58",
+      "file_sha256": {
+        "default/train/0000.parquet": "517591c5f4c320de92b118c8656739e64166ded63412edb4d7ac83e777b7a6a3",
+        "default/validation/0000.parquet": "2c54d0c60d222eb7c50f00d02991504d1a0ae7cf11674b785ad624b50b2dcc29"
+      },
+      "runs": {
+        "1": {
+          "archive_sha256": "0e5510348dc5cc9a97ce1144248e8ab61482979f90e216643a881f0fcf44436e",
+          "arrays": {
+            "test_idx": "35b65d72405471cca92643de226ea6514ffa40b8e88047a778a32b5a65ffa3d4",
+            "train_full_idx": "9a43adaa9fdcc6ab9ad78fdac8c039a8d35997c7709a0e4d3696ba12143053c1",
+            "train_free_idx": "d5d602814350024780c78aa7c134a1d5d82b2b188cd9755785fd5e909b0fe6c7",
+            "y": "e004d4b8f904e3d8d961bdb30da8ff0524f845c442bb651a8e77b23dcf64718b",
+            "p": "22238fd249400547bca06c7469a060236c8843e5f6d076cc81d1b7906452f2be",
+            "p2": "b920b229c34083287ba802137f1dfec299f7959ef92b014c043bb08d4625c988",
+            "near": "7111ac8421c06cdcbff54c4d46dcadc6a84b5af314cdf08531ae3795c6189081",
+            "exact_group": "784d84d8bda57ca713695c5ae1a7500d6ee90c3259d88726a98bb453b0e06d9b",
+            "near_group": "4f7f3efb477fe9f6d0219bedaae18b38686996f0a688e85ee57f3fd17a3035cf"
+          }
+        },
+        "2": {
+          "archive_sha256": "286f705e845c6009ad853d31d4168312b25b422d429348990b9e9c4228e935f3",
+          "arrays": {
+            "test_idx": "35b65d72405471cca92643de226ea6514ffa40b8e88047a778a32b5a65ffa3d4",
+            "train_full_idx": "2c57290c312890261d8274c53f6003dc699d65c5fccb09a5794b9114c8f1b57f",
+            "train_free_idx": "5cb474fd6ac322bfc666db1060eb5d3f3bb89f45a2131233a69970efeb172796",
+            "y": "e004d4b8f904e3d8d961bdb30da8ff0524f845c442bb651a8e77b23dcf64718b",
+            "p": "fe698e9144a22a7e8ef2c430cf81ef32e7f24452d171cff232c24d36f4e07733",
+            "p2": "3431750d54be07202e032fc1b3476bf2df67b43bb28b838275d7a68bfb0e458c",
+            "near": "7111ac8421c06cdcbff54c4d46dcadc6a84b5af314cdf08531ae3795c6189081",
+            "exact_group": "784d84d8bda57ca713695c5ae1a7500d6ee90c3259d88726a98bb453b0e06d9b",
+            "near_group": "4f7f3efb477fe9f6d0219bedaae18b38686996f0a688e85ee57f3fd17a3035cf"
+          }
+        },
+        "3": {
+          "archive_sha256": "490d51f75ba8502c220ab6db79c5a2af3f11ac709c3c770e1b1f226a40c707ae",
+          "arrays": {
+            "test_idx": "35b65d72405471cca92643de226ea6514ffa40b8e88047a778a32b5a65ffa3d4",
+            "train_full_idx": "20420b7468747e177cb7a35278d94545a651c27b32e60eb77943c967e27b13b8",
+            "train_free_idx": "7eabd64f3cb85d517928c3851b6b9db863949676eaed227af8c700b3e6818786",
+            "y": "e004d4b8f904e3d8d961bdb30da8ff0524f845c442bb651a8e77b23dcf64718b",
+            "p": "eae47e5d91d9960e6b6f4fc73a58c51d768257c0fa1ac29d923412ddde31cf95",
+            "p2": "ab0c715279b431546218f1b87e75507bb32732b5512bb2748b7c3c5f298c4336",
+            "near": "7111ac8421c06cdcbff54c4d46dcadc6a84b5af314cdf08531ae3795c6189081",
+            "exact_group": "784d84d8bda57ca713695c5ae1a7500d6ee90c3259d88726a98bb453b0e06d9b",
+            "near_group": "4f7f3efb477fe9f6d0219bedaae18b38686996f0a688e85ee57f3fd17a3035cf"
+          }
+        }
+      },
+      "n_near": 715
+    },
+    "intanm/indonesian-financial-topic-classification-dataset": {
+      "parquet_revision": "a201735d0338a746e939f8fb83f3edd72d9c7572",
+      "file_sha256": {
+        "default/train/0000.parquet": "afaaca50f9da535e48b549efea890de36b16d2d44cbf522513b2b1ed5c1454e6",
+        "default/test/0000.parquet": "d3f5d3cee0d87a40509cdeccef1be446d0a768811daab0a4e0f2fca840a99272"
+      },
+      "runs": {
+        "1": {
+          "archive_sha256": "50531709fc071b1d1b96a0514776367008509209c342236bd39dd3cbfa79ab78",
+          "arrays": {
+            "test_idx": "fcc04c18d96a5a1c32d20e5e72e98ed4ba8cd319b2610ad50955a7847f940551",
+            "train_full_idx": "4aeb2fe494ef572e04610dea75145551c7a04ab6c94c7a2e6d2b99b76d3f5d65",
+            "train_free_idx": "9a9041f88cca599d906f32f36459e9fd00d371f523f63521ce4bb51e07d20cbb",
+            "y": "f2c3131d222e40d6a318adbd6a6d7d4263417ba97f498854519e268015df7d55",
+            "p": "e5647da6172122dc267b382db4604382eb3090c977044315bc2e33f1d7efeb1b",
+            "p2": "57adb1f7e79a38be4441ba4998c08418b3fbd533f07c6afe900e12c02a558b47",
+            "near": "8e98a2f8a91c15a5a681894f4d5aeea624a2a301b5c83f34b951a2d747f29313",
+            "exact_group": "38425dcaa37fdda094d18beab8a69e3fa4193dbca8355a6e32320e0311d908b1",
+            "near_group": "1e0cd0e6b6e6c2e5fcb24b96564b234c7daf03066d07f22b270341d38d151d79"
+          }
+        },
+        "2": {
+          "archive_sha256": "406309b39b8a09541d391a8a07b899510c538a3614fa0b74bf93880ac4c6af27",
+          "arrays": {
+            "test_idx": "fcc04c18d96a5a1c32d20e5e72e98ed4ba8cd319b2610ad50955a7847f940551",
+            "train_full_idx": "75e6a54236855d181a1ade8f2260b9b3f5c0c33b2fd9ef1ca4adff79d55e223b",
+            "train_free_idx": "c75b04e0be4ad980a2abcb562c8e50fac284378b56097f7099d3db5fe2ca6abd",
+            "y": "f2c3131d222e40d6a318adbd6a6d7d4263417ba97f498854519e268015df7d55",
+            "p": "82560a29fb0ea359029fa8f00b27369fbe85e42a5bced2b328a65a6d8f14d905",
+            "p2": "ab15839f3c4897696904ceeaf38f92ed0b419ed37ad60ec05b990388a023280a",
+            "near": "8e98a2f8a91c15a5a681894f4d5aeea624a2a301b5c83f34b951a2d747f29313",
+            "exact_group": "38425dcaa37fdda094d18beab8a69e3fa4193dbca8355a6e32320e0311d908b1",
+            "near_group": "1e0cd0e6b6e6c2e5fcb24b96564b234c7daf03066d07f22b270341d38d151d79"
+          }
+        },
+        "3": {
+          "archive_sha256": "f8f9924b867cd1104243f107bf5e2141acb6528c35da72ef30e5e7768f237b8b",
+          "arrays": {
+            "test_idx": "fcc04c18d96a5a1c32d20e5e72e98ed4ba8cd319b2610ad50955a7847f940551",
+            "train_full_idx": "91724d2700aaf3000a7a4002d59d465f3b7cb9d1d6c3e2774b9b6ca16b0d8d19",
+            "train_free_idx": "14423f8285a0c8691931a285ec690042fecf6fd4baebf2be1f5b1a0521d45637",
+            "y": "f2c3131d222e40d6a318adbd6a6d7d4263417ba97f498854519e268015df7d55",
+            "p": "b7cc0605ce0ab7253f9f1f6866c89fa162c91b9003c22776c73c5198819c2ed4",
+            "p2": "2d922132e1e1347655881c70266e771bcc1ee71a2df5bfb12f2d447a4d36e7d9",
+            "near": "8e98a2f8a91c15a5a681894f4d5aeea624a2a301b5c83f34b951a2d747f29313",
+            "exact_group": "38425dcaa37fdda094d18beab8a69e3fa4193dbca8355a6e32320e0311d908b1",
+            "near_group": "1e0cd0e6b6e6c2e5fcb24b96564b234c7daf03066d07f22b270341d38d151d79"
+          }
+        }
+      },
+      "n_near": 349
+    },
+    "KidzRizal/twitter-sentiment-analysis": {
+      "parquet_revision": "2dd85fbfe3013a022001e478de545823e389821d",
+      "file_sha256": {
+        "default/train/0000.parquet": "8a4e2f8377483c788e120426f905085fe261fc59a440ef6b1babf0576f6317b0",
+        "default/test/0000.parquet": "c5a3b416da73c3632e20f9b0cec9a027a00960e9f88d79ddeb1043bf4d5e961b"
+      },
+      "runs": {
+        "1": {
+          "archive_sha256": "eb2ac3541f8404fcc440e3984f961e500d21db4be07492e4d45670ccdf2b683a",
+          "arrays": {
+            "test_idx": "40937bab33806a9d9793879cd6a21fea4029330d5ea6edb55594a2f57aeafdad",
+            "train_full_idx": "9fb6cd8af612758212991556b02522f3c5ee1d93f12e44a54e54697ae65c9b84",
+            "train_free_idx": "0a7d088a63682897ecc77a84f863128a8dd7ea6da09cb233ed71868cd1d6e097",
+            "y": "e07af4fb644811b8faa3e56a117af29bbcc236782a9cea0ee91653e11a6ac92c",
+            "p": "dbcb83412ca66924e01d500da00b49e4795ec94e8a6b6d242c00b0bc30cd0727",
+            "p2": "bd608c72090aeb92d5cc193ffc7d9815c99d30833088dd474ae3ebc6ca9e2584",
+            "near": "1d113525630db750fd2b914f9503669c094713a27052bface133973590207313",
+            "exact_group": "6b104edf8c240dabbc780be6beb309e1fe9cf310921beffc6244b83ec35a3a9b",
+            "near_group": "e4f5be85551ac2950897d60906364eeb4299700061cba78256a1d1c5a83598e9"
+          }
+        },
+        "2": {
+          "archive_sha256": "84d4d573a7b8de98c751a441829c340dff1483ca3c1b46f07f50140ca5ad8503",
+          "arrays": {
+            "test_idx": "40937bab33806a9d9793879cd6a21fea4029330d5ea6edb55594a2f57aeafdad",
+            "train_full_idx": "dd06e8c221e2d1a1f12d6a877dc24021a5dabeeb7f198afe379428504c0146a4",
+            "train_free_idx": "9c5d60856b8d15b8ba4d0ad8686de14ba92e2218ecfb0f8c8f6242088a540fe1",
+            "y": "e07af4fb644811b8faa3e56a117af29bbcc236782a9cea0ee91653e11a6ac92c",
+            "p": "f2bba300dfd98c09c2bcb35fca6d00719ea7e64d4669ba65877fbe888d574645",
+            "p2": "793de7ae13abdf7421a781f4b0cf282e76816c8982e6f117c34949820f365373",
+            "near": "1d113525630db750fd2b914f9503669c094713a27052bface133973590207313",
+            "exact_group": "6b104edf8c240dabbc780be6beb309e1fe9cf310921beffc6244b83ec35a3a9b",
+            "near_group": "e4f5be85551ac2950897d60906364eeb4299700061cba78256a1d1c5a83598e9"
+          }
+        },
+        "3": {
+          "archive_sha256": "cf3af1d705fcd2718f42bfe25362e9ffff5eb057019860d32b2d19b8d44390da",
+          "arrays": {
+            "test_idx": "40937bab33806a9d9793879cd6a21fea4029330d5ea6edb55594a2f57aeafdad",
+            "train_full_idx": "85f095c8a11598353383f7ddf924ec040ab03494a9c5c856d7cff356d0c03d39",
+            "train_free_idx": "2d21730d95179e957ad49e4f60b6dc76247046fe65de12d3859cc796383c30d7",
+            "y": "e07af4fb644811b8faa3e56a117af29bbcc236782a9cea0ee91653e11a6ac92c",
+            "p": "96894e631cfd94cf35b5454bba799219d09f71c7418404252f1e6c6ad238538d",
+            "p2": "62efc62258ab99c08a1eae214318a49859a24ee16983d978017789d09aa1a6e6",
+            "near": "1d113525630db750fd2b914f9503669c094713a27052bface133973590207313",
+            "exact_group": "6b104edf8c240dabbc780be6beb309e1fe9cf310921beffc6244b83ec35a3a9b",
+            "near_group": "e4f5be85551ac2950897d60906364eeb4299700061cba78256a1d1c5a83598e9"
+          }
+        }
+      },
+      "n_near": 262
+    }
+  }
+}

@@ -1,0 +1,11 @@
+Google Play TF-IDF full 0.8442 SD 0.0067 test delta -0.0051 train delta 0.0061 range -0.0003 0.0153
+Google Play IndoBERT (archived) full 0.8786 SD 0.0005 test delta -0.0022 train delta 0.0038 range -0.0006 0.0069
+Financial topic TF-IDF full 0.6474 SD 0.0049 test delta -0.0294 train delta -0.0102 range -0.0147 -0.0028
+Financial topic IndoBERT (archived) full 0.6909 SD 0.0149 test delta -0.0101 train delta 0.0284 range 0.0166 0.0347
+Twitter sentiment TF-IDF full 0.7191 SD 0.0056 test delta -0.0329 train delta -0.0155 range -0.0197 -0.0119
+Twitter sentiment IndoBERT (archived) full 0.7836 SD 0.0047 test delta -0.0216 train delta -0.0117 range -0.0196 -0.0007
+Financial topic test delta -0.0479 train delta -0.0809 near CI -0.0613084644954853 -0.039426240032936384 -0.10302128591732664 -0.06131173529260532
+TyDiQA-ID test delta -0.0424 train delta -0.038 near CI -0.05589289102042779 -0.030026301070142706 -0.05286152174867776 -0.024337165037254867
+Twitter sentiment test delta -0.0364 train delta -0.0157 near CI -0.04431044899479004 -0.02874929695726287 -0.026585061416704556 -0.005860753192770235
+Google Play test delta -0.0011 train delta -0.0019 near CI -0.007488512840266812 0.006910047903915235 -0.007685947896902148 0.0038892308626052793
+IndoNews test delta 0.0052 train delta -0.003 near CI -0.0011479363831200962 0.016857309406741443 -0.030114121178438886 0.016610401138732297

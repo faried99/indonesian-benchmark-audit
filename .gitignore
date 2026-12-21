@@ -1,0 +1,9 @@
+__pycache__/
+*.parquet
+*.npz
+*.pt
+*.bin
+*.safetensors
+.env
+results/
+private_*
