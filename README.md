@@ -26,3 +26,9 @@ Code: MIT (see `LICENSE`). Numerical files in `online_resource_1/`: CC BY 4.0.
 ## Citation
 
 Effendy, F. Benchmark integrity in Indonesian NLP: An empirical audit of 17 classification and inference datasets. Language Resources and Evaluation (manuscript in preparation).
+
+
+## Additions (23 Dec 2026)
+
+- `clean_splits/`: duplicate-clean training splits as **row numbers only** (no text). Rows index the pinned Hugging Face parquet files in `code/specs.json`, concatenated in sorted path order. Produced by `code/clean_split.py` with the audit's own detector (char_wb 4-5-gram TF-IDF, cosine >= 0.9). Twin and near counts equal the manuscript's.
+- `online_resource_1/extension_gpu_*`: extension test on a free Kaggle T4 (5 datasets x seeds 1-3 x IndoBERT-p1 and XLM-R base, TF-IDF refit on the same indices; 2,000 test rows, 1,710 for TyDiQA-ID NLI). Reported as run, including failed fits (XLM-R Twitter seed 2; TyDiQA-ID NLI models near chance). Library versions differ from the CPU runs, so these numbers are not mixed with the main tables.
