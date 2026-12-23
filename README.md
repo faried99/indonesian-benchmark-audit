@@ -1,6 +1,6 @@
 # Benchmark integrity in Indonesian NLP: code and Online Resource 1
 
-Code and numerical evidence for the article *Benchmark integrity in Indonesian NLP: An empirical audit of 17 classification and inference datasets* (Faried Effendy, Universitas Airlangga; submitted to Language Resources and Evaluation).
+Code and numerical evidence for the article *Benchmark integrity in Indonesian NLP: An empirical audit of 17 classification and inference datasets* (Faried Effendy, Universitas Airlangga; manuscript in preparation for Language Resources and Evaluation).
 
 ## What is here
 
@@ -25,4 +25,4 @@ Code: MIT (see `LICENSE`). Numerical files in `online_resource_1/`: CC BY 4.0.
 
 ## Citation
 
-Effendy, F. Benchmark integrity in Indonesian NLP: An empirical audit of 17 classification and inference datasets. Language Resources and Evaluation (under review).
+Effendy, F. Benchmark integrity in Indonesian NLP: An empirical audit of 17 classification and inference datasets. Language Resources and Evaluation (manuscript in preparation).
