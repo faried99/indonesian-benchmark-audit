@@ -11,11 +11,11 @@ Code and numerical evidence for the article *Benchmark integrity in Indonesian N
 - `controlled_test/` the controlled-composition test on financial topic: frozen design, script, all 160 fits and per-item predictions.
 - `clean_splits/` duplicate-clean training splits for the five follow-up datasets, as row numbers.
 - `data_checks/` counts of truncated and empty texts, candidate-group sizes and related checks.
-- `human_rating/` protocol, rater guide, sampled pairs as row numbers and round 1 aggregates.
+- `human_rating/` protocol, rater guide, sampled pairs as row numbers, round 1 aggregates, and the round 2 ratings with their analysis script.
 
 ## What is not here
 
-No source dataset text is redistributed. The datasets are public on the Hugging Face hub and are fetched at the pinned revisions listed in `online_resource_1/dataset_revisions.csv`. Row indices are frozen and hashed in `frozen_matched_manifest.json`; model weights, the per-item predictions of the matched-index runs and the historical IndoBERT predictions are not included. Per-item predictions are included for the controlled test only. `fixed_label_sensitivity.py` needs the archived prediction arrays, which are available from the corresponding author on request; its aggregate output is in `online_resource_1/fixed_label_sensitivity.csv`. The individual human ratings are not in this repository.
+No source dataset text is redistributed. The datasets are public on the Hugging Face hub and are fetched at the pinned revisions listed in `online_resource_1/dataset_revisions.csv`. Row indices are frozen and hashed in `frozen_matched_manifest.json`; model weights, the per-item predictions of the matched-index runs and the historical IndoBERT predictions are not included. Per-item predictions are included for the controlled test only. `fixed_label_sensitivity.py` needs the archived prediction arrays, which are available from the corresponding author on request; its aggregate output is in `online_resource_1/fixed_label_sensitivity.csv`. The individual human ratings are included for round 2 only.
 
 ## Running
 
