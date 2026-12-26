@@ -7,3 +7,4 @@ __pycache__/
 .env
 results/
 private_*
+!controlled_test/prediksi.npz

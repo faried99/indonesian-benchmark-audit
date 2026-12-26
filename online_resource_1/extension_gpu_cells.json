@@ -1,0 +1,2520 @@
+{
+ "pin": "954b6f6e12f5d14a25494a8c19934eb286b07501",
+ "models": {
+  "indobenchmark/indobert-base-p1": [
+   "indobenchmark/indobert-base-p1",
+   "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  ],
+  "xlm-roberta-base": [
+   "xlm-roberta-base",
+   "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  ]
+ },
+ "cells": [
+  {
+   "f1_all": 0.850935969101297,
+   "f1_without": 0.846912199631118,
+   "f1_fixed": 0.85412172220566,
+   "delta_removal": -0.004023769470179017,
+   "delta_fixed": 0.003185753104362976,
+   "dataset": "jakartaresearch/google-play-review",
+   "seed": 1,
+   "model": "tfidf_lr",
+   "n_test": 2000,
+   "n_near": 715,
+   "exact_cluster": {
+    "groups": 1523,
+    "max_group": 139,
+    "non_singleton_rows": 545,
+    "removal": {
+     "mean": -0.003772713844944632,
+     "ci": [
+      -0.010056982208844397,
+      0.0035643574923910266
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.003042774912431701,
+     "ci": [
+      -0.00995764008946228,
+      0.0158391939012287
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1484,
+    "max_group": 142,
+    "non_singleton_rows": 602,
+    "removal": {
+     "mean": -0.0038074428295040022,
+     "ci": [
+      -0.010139814546508256,
+      0.00355873385934238
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.0031956342998503617,
+     "ci": [
+      -0.009588423353779976,
+      0.01596854930292342
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "d6a354321becf787983d1277b3070dcc4e459c468207cd1ffa973fbaf8a15fd6"
+  },
+  {
+   "f1_all": 0.8825826513973611,
+   "f1_without": 0.8805651082814387,
+   "f1_fixed": 0.8907258254439263,
+   "delta_removal": -0.0020175431159223933,
+   "delta_fixed": 0.008143174046565171,
+   "dataset": "jakartaresearch/google-play-review",
+   "seed": 1,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 2000,
+   "n_near": 715,
+   "exact_cluster": {
+    "groups": 1523,
+    "max_group": 139,
+    "non_singleton_rows": 545,
+    "removal": {
+     "mean": -0.0017793737495604355,
+     "ci": [
+      -0.008081063714117143,
+      0.005418387396976142
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.00822771704104278,
+     "ci": [
+      -0.00415701664820278,
+      0.021100983740738485
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1484,
+    "max_group": 142,
+    "non_singleton_rows": 602,
+    "removal": {
+     "mean": -0.001896985251062552,
+     "ci": [
+      -0.008004225798287471,
+      0.0052339103639920895
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.008030256162558919,
+     "ci": [
+      -0.005095165477074592,
+      0.02147550523081054
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "5b3f05e356077fd14ec3b4325657c4b57389566e379b7f6dc069c9cdddb54b25",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.8830012518866048,
+   "f1_without": 0.8818923065840061,
+   "f1_fixed": 0.8846717839988296,
+   "delta_removal": -0.0011089453025987517,
+   "delta_fixed": 0.0016705321122247874,
+   "dataset": "jakartaresearch/google-play-review",
+   "seed": 1,
+   "model": "xlm-roberta-base",
+   "n_test": 2000,
+   "n_near": 715,
+   "exact_cluster": {
+    "groups": 1523,
+    "max_group": 139,
+    "non_singleton_rows": 545,
+    "removal": {
+     "mean": -0.0008796726249156412,
+     "ci": [
+      -0.0071170287461961666,
+      0.006283204031080489
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.0015743413620524797,
+     "ci": [
+      -0.01081273316115619,
+      0.013973055584046476
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1484,
+    "max_group": 142,
+    "non_singleton_rows": 602,
+    "removal": {
+     "mean": -0.001019781262543756,
+     "ci": [
+      -0.007086268725921924,
+      0.006135952092041357
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.0017538954308415839,
+     "ci": [
+      -0.011104230050483041,
+      0.01482569289816681
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "a630d15b17832bc7c560c57b7763a9c72ba6e126555b872d691e62270da5452f",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.8375894260691027,
+   "f1_without": 0.8314124932530658,
+   "f1_fixed": 0.8529103271264453,
+   "delta_removal": -0.0061769328160369286,
+   "delta_fixed": 0.015320901057342629,
+   "dataset": "jakartaresearch/google-play-review",
+   "seed": 2,
+   "model": "tfidf_lr",
+   "n_test": 2000,
+   "n_near": 715,
+   "exact_cluster": {
+    "groups": 1523,
+    "max_group": 139,
+    "non_singleton_rows": 545,
+    "removal": {
+     "mean": -0.0059179650716755265,
+     "ci": [
+      -0.012034635534162888,
+      0.0011244150566694045
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.015352271502256353,
+     "ci": [
+      0.0007318344912736922,
+      0.03036762801359713
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1484,
+    "max_group": 142,
+    "non_singleton_rows": 602,
+    "removal": {
+     "mean": -0.0060225558870890955,
+     "ci": [
+      -0.011991202139200657,
+      0.0012177836744894474
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.015737823003744433,
+     "ci": [
+      0.0004053299982332146,
+      0.03092986926241264
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "8a29be783bfc0550d4b32b6c5a3afd870064dc60a0ef012461238c9c400ca10b"
+  },
+  {
+   "f1_all": 0.8795895061772991,
+   "f1_without": 0.8776714741301348,
+   "f1_fixed": 0.8827655324946779,
+   "delta_removal": -0.001918032047164342,
+   "delta_fixed": 0.0031760263173787884,
+   "dataset": "jakartaresearch/google-play-review",
+   "seed": 2,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 2000,
+   "n_near": 715,
+   "exact_cluster": {
+    "groups": 1523,
+    "max_group": 139,
+    "non_singleton_rows": 545,
+    "removal": {
+     "mean": -0.0016874820005482393,
+     "ci": [
+      -0.008005413653951432,
+      0.005668200347678155
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.003266402233881909,
+     "ci": [
+      -0.010327785826119557,
+      0.016602986693246058
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1484,
+    "max_group": 142,
+    "non_singleton_rows": 602,
+    "removal": {
+     "mean": -0.0018084770680105585,
+     "ci": [
+      -0.008005256326893547,
+      0.005397652163106817
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.003253637636637103,
+     "ci": [
+      -0.009866534575783379,
+      0.01696271969417829
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "0486b0e860cbf0bd31ef3d91e8bd09fb48404b109c04e144f38ddb114c7739c7",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.8886171917960478,
+   "f1_without": 0.8882765062281138,
+   "f1_fixed": 0.8896940599316477,
+   "delta_removal": -0.00034068556793398486,
+   "delta_fixed": 0.0010768681355999288,
+   "dataset": "jakartaresearch/google-play-review",
+   "seed": 2,
+   "model": "xlm-roberta-base",
+   "n_test": 2000,
+   "n_near": 715,
+   "exact_cluster": {
+    "groups": 1523,
+    "max_group": 139,
+    "non_singleton_rows": 545,
+    "removal": {
+     "mean": -0.00012221573371347705,
+     "ci": [
+      -0.0065435553872128654,
+      0.0071960165336165645
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.0010221957762051406,
+     "ci": [
+      -0.010474107657595886,
+      0.01209023553188575
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1484,
+    "max_group": 142,
+    "non_singleton_rows": 602,
+    "removal": {
+     "mean": -0.0002753993004334116,
+     "ci": [
+      -0.006296839821775138,
+      0.006913238631091198
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.001242508616805738,
+     "ci": [
+      -0.010014093055009847,
+      0.01281104049984103
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "b4a1c58e16301bde0011f83c3ee92795206a0de2ec743124bd4864ccdcabeb2a",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.8439418476983185,
+   "f1_without": 0.838719656632938,
+   "f1_fixed": 0.8436046325109878,
+   "delta_removal": -0.005222191065380466,
+   "delta_fixed": -0.0003372151873306528,
+   "dataset": "jakartaresearch/google-play-review",
+   "seed": 3,
+   "model": "tfidf_lr",
+   "n_test": 2000,
+   "n_near": 715,
+   "exact_cluster": {
+    "groups": 1523,
+    "max_group": 139,
+    "non_singleton_rows": 545,
+    "removal": {
+     "mean": -0.004968130210018046,
+     "ci": [
+      -0.011174697017109575,
+      0.0022578123603755954
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.0003628488461193712,
+     "ci": [
+      -0.016226268168884738,
+      0.015165195060763147
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1484,
+    "max_group": 142,
+    "non_singleton_rows": 602,
+    "removal": {
+     "mean": -0.005058323529394674,
+     "ci": [
+      -0.0111725830938144,
+      0.001969781735142857
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.0002581575506766681,
+     "ci": [
+      -0.01583922660308298,
+      0.015287358470260113
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "4eed802e657da362c0afa9b0a70e3dc6a024473d08ae514808b8bd74856cdfaa"
+  },
+  {
+   "f1_all": 0.8852740740740741,
+   "f1_without": 0.8836612747464992,
+   "f1_fixed": 0.8773689071240585,
+   "delta_removal": -0.0016127993275748542,
+   "delta_fixed": -0.00790516695001564,
+   "dataset": "jakartaresearch/google-play-review",
+   "seed": 3,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 2000,
+   "n_near": 715,
+   "exact_cluster": {
+    "groups": 1523,
+    "max_group": 139,
+    "non_singleton_rows": 545,
+    "removal": {
+     "mean": -0.0014035466504306448,
+     "ci": [
+      -0.007484257111273429,
+      0.00600281111853419
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.0075294007374755514,
+     "ci": [
+      -0.021315041855365265,
+      0.006984065919216058
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1484,
+    "max_group": 142,
+    "non_singleton_rows": 602,
+    "removal": {
+     "mean": -0.001473187583036688,
+     "ci": [
+      -0.0075477245931769325,
+      0.0054867310967697
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.008217197485776146,
+     "ci": [
+      -0.02242720441516835,
+      0.005688490348166069
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "0eccf751d8e6e8e516af0d4ec23fbe4f93fb6e9f424af2eb471992964cdc7b97",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.866562109854114,
+   "f1_without": 0.8657104414050764,
+   "f1_fixed": 0.8804753744525842,
+   "delta_removal": -0.0008516684490376125,
+   "delta_fixed": 0.013913264598470199,
+   "dataset": "jakartaresearch/google-play-review",
+   "seed": 3,
+   "model": "xlm-roberta-base",
+   "n_test": 2000,
+   "n_near": 715,
+   "exact_cluster": {
+    "groups": 1523,
+    "max_group": 139,
+    "non_singleton_rows": 545,
+    "removal": {
+     "mean": -0.0006425489524949335,
+     "ci": [
+      -0.00757805577777664,
+      0.00693891640574463
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.01401724341033173,
+     "ci": [
+      -0.000789700851611344,
+      0.028115102567530272
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1484,
+    "max_group": 142,
+    "non_singleton_rows": 602,
+    "removal": {
+     "mean": -0.0006675605548482324,
+     "ci": [
+      -0.007608262393407447,
+      0.006951626713422431
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.013967582960966007,
+     "ci": [
+      -0.0005657940856520244,
+      0.028999088542511205
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "941cdedb010e277d7602b9ada6030b76cccde8d8cc4ebc2c0a7ec489240220e4",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.900515305256451,
+   "f1_without": 0.9064773476098129,
+   "f1_fixed": 0.9065067354149587,
+   "delta_removal": 0.0059620423533619515,
+   "delta_fixed": 0.005991430158507782,
+   "dataset": "jakartaresearch/indonews",
+   "seed": 1,
+   "model": "tfidf_lr",
+   "n_test": 2000,
+   "n_near": 101,
+   "exact_cluster": {
+    "groups": 1934,
+    "max_group": 67,
+    "non_singleton_rows": 67,
+    "removal": {
+     "mean": 0.005843417926319875,
+     "ci": [
+      -0.0012329352998759007,
+      0.01959500292090616
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.00683251138264431,
+     "ci": [
+      -0.024594777608034947,
+      0.030979210136906514
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1924,
+    "max_group": 67,
+    "non_singleton_rows": 85,
+    "removal": {
+     "mean": 0.0058969184638653395,
+     "ci": [
+      -0.0013506019900354105,
+      0.019516447458222067
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.006349788460092297,
+     "ci": [
+      -0.025700537266061883,
+      0.03153485910320071
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "d24b23face9da7cef31a04be48fb8264d81e4276cc3be146aa1a5ff47bf4936e"
+  },
+  {
+   "f1_all": 0.9167482479308774,
+   "f1_without": 0.9247930613529427,
+   "f1_fixed": 0.9173660609120458,
+   "delta_removal": 0.008044813422065311,
+   "delta_fixed": 0.0006178129811683641,
+   "dataset": "jakartaresearch/indonews",
+   "seed": 1,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 2000,
+   "n_near": 101,
+   "exact_cluster": {
+    "groups": 1934,
+    "max_group": 67,
+    "non_singleton_rows": 67,
+    "removal": {
+     "mean": 0.007929223257469852,
+     "ci": [
+      -0.0011307132938482539,
+      0.023261757585078674
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.0015494702129293034,
+     "ci": [
+      -0.02794371656146682,
+      0.024790014868333467
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1924,
+    "max_group": 67,
+    "non_singleton_rows": 85,
+    "removal": {
+     "mean": 0.008006724934066352,
+     "ci": [
+      -0.0011775220345716874,
+      0.023008243663320844
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.0015616091326734526,
+     "ci": [
+      -0.028914922777284097,
+      0.02513562678586988
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "760cea7578874e378840d199322f9ff7b157c3e0a944183296040609d40b198f",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.9172137581288722,
+   "f1_without": 0.9231005042175473,
+   "f1_fixed": 0.9089339154964229,
+   "delta_removal": 0.005886746088675121,
+   "delta_fixed": -0.008279842632449297,
+   "dataset": "jakartaresearch/indonews",
+   "seed": 1,
+   "model": "xlm-roberta-base",
+   "n_test": 2000,
+   "n_near": 101,
+   "exact_cluster": {
+    "groups": 1934,
+    "max_group": 67,
+    "non_singleton_rows": 67,
+    "removal": {
+     "mean": 0.005772517722124805,
+     "ci": [
+      -0.0011856985022813183,
+      0.019029646873737715
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.007599717420395104,
+     "ci": [
+      -0.036907875882008556,
+      0.014293852892283129
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1924,
+    "max_group": 67,
+    "non_singleton_rows": 85,
+    "removal": {
+     "mean": 0.005843464273904289,
+     "ci": [
+      -0.0012336803591291273,
+      0.01921294706662838
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.007741610932436982,
+     "ci": [
+      -0.037247841968058415,
+      0.01530003149324549
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "361807bbb59f1f2cad3421f8f6139a3ac099b94719234dd6c0830c38b6bc0c75",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.9119026976122045,
+   "f1_without": 0.9178233567402501,
+   "f1_fixed": 0.9024185737093952,
+   "delta_removal": 0.005920659128045513,
+   "delta_fixed": -0.009484123902809394,
+   "dataset": "jakartaresearch/indonews",
+   "seed": 2,
+   "model": "tfidf_lr",
+   "n_test": 2000,
+   "n_near": 101,
+   "exact_cluster": {
+    "groups": 1934,
+    "max_group": 67,
+    "non_singleton_rows": 67,
+    "removal": {
+     "mean": 0.005808964216355025,
+     "ci": [
+      -0.0013278094825224269,
+      0.019438096766435608
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.008769710476402823,
+     "ci": [
+      -0.03896769381873494,
+      0.015199897119744243
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1924,
+    "max_group": 67,
+    "non_singleton_rows": 85,
+    "removal": {
+     "mean": 0.00585435491086552,
+     "ci": [
+      -0.0014357273462423687,
+      0.019660269726290903
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.009121731760026957,
+     "ci": [
+      -0.039690745500389465,
+      0.014806640958473326
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "3faf80f00e49656e6ec1d1e510aef2a78221fd80e067421196c4823eea228473"
+  },
+  {
+   "f1_all": 0.9191731499117545,
+   "f1_without": 0.9270729867990738,
+   "f1_fixed": 0.9137372915336777,
+   "delta_removal": 0.007899836887319323,
+   "delta_fixed": -0.005435858378076808,
+   "dataset": "jakartaresearch/indonews",
+   "seed": 2,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 2000,
+   "n_near": 101,
+   "exact_cluster": {
+    "groups": 1934,
+    "max_group": 67,
+    "non_singleton_rows": 67,
+    "removal": {
+     "mean": 0.007782057857224656,
+     "ci": [
+      -0.0010667212728885129,
+      0.02263672486561023
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.004835609554207162,
+     "ci": [
+      -0.03594912695732164,
+      0.018917507977181607
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1924,
+    "max_group": 67,
+    "non_singleton_rows": 85,
+    "removal": {
+     "mean": 0.007857805973317974,
+     "ci": [
+      -0.0010568742709601536,
+      0.022781962671349784
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.0050898112154602985,
+     "ci": [
+      -0.03623705479372186,
+      0.019015392181074498
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "1b2b17272548840c90846128e3f0507d2b57a60d38e8cdea1eb912b6369578fa",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.918550877411584,
+   "f1_without": 0.924511596592654,
+   "f1_fixed": 0.9027178871771018,
+   "delta_removal": 0.0059607191810699955,
+   "delta_fixed": -0.015832990234482258,
+   "dataset": "jakartaresearch/indonews",
+   "seed": 2,
+   "model": "xlm-roberta-base",
+   "n_test": 2000,
+   "n_near": 101,
+   "exact_cluster": {
+    "groups": 1934,
+    "max_group": 67,
+    "non_singleton_rows": 67,
+    "removal": {
+     "mean": 0.005848908763326932,
+     "ci": [
+      -0.0011994666842088414,
+      0.019115545557241917
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.015112092921603579,
+     "ci": [
+      -0.04471222336625667,
+      0.004810558176802798
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1924,
+    "max_group": 67,
+    "non_singleton_rows": 85,
+    "removal": {
+     "mean": 0.005918550411142026,
+     "ci": [
+      -0.0012456087000775884,
+      0.01939207052284011
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.01520043953860392,
+     "ci": [
+      -0.04468784787447924,
+      0.00534011460879051
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "e12386ee9310e0f6ea66099d875cf3e82c9382575e57c9b3b336d21da9b804f7",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.9168245575353392,
+   "f1_without": 0.9226014438882968,
+   "f1_fixed": 0.8919428029558087,
+   "delta_removal": 0.005776886352957589,
+   "delta_fixed": -0.024881754579530457,
+   "dataset": "jakartaresearch/indonews",
+   "seed": 3,
+   "model": "tfidf_lr",
+   "n_test": 2000,
+   "n_near": 101,
+   "exact_cluster": {
+    "groups": 1934,
+    "max_group": 67,
+    "non_singleton_rows": 67,
+    "removal": {
+     "mean": 0.005649699314115931,
+     "ci": [
+      -0.0013348024151490835,
+      0.019451905907973736
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.02424497233180735,
+     "ci": [
+      -0.054676625220647895,
+      -0.002123116012369128
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1924,
+    "max_group": 67,
+    "non_singleton_rows": 85,
+    "removal": {
+     "mean": 0.005707348973659137,
+     "ci": [
+      -0.0014534842674640697,
+      0.019433433844492032
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.024372153606858325,
+     "ci": [
+      -0.05559214220500408,
+      -0.0017408304202195714
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "3343ea9477f13964c1e7d82a9f4eb4e3594ff624aeb3b6c38a8eddb0690226e5"
+  },
+  {
+   "f1_all": 0.9283014753453847,
+   "f1_without": 0.9346924209659557,
+   "f1_fixed": 0.9113589753811165,
+   "delta_removal": 0.006390945620571076,
+   "delta_fixed": -0.01694249996426811,
+   "dataset": "jakartaresearch/indonews",
+   "seed": 3,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 2000,
+   "n_near": 101,
+   "exact_cluster": {
+    "groups": 1934,
+    "max_group": 67,
+    "non_singleton_rows": 67,
+    "removal": {
+     "mean": 0.006244500518853107,
+     "ci": [
+      -0.001095837315200568,
+      0.020255874387481644
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.016451366152695795,
+     "ci": [
+      -0.04555785382271787,
+      0.004422400628755802
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1924,
+    "max_group": 67,
+    "non_singleton_rows": 85,
+    "removal": {
+     "mean": 0.006310588149994492,
+     "ci": [
+      -0.0011786219505093981,
+      0.020245395475643743
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.016379217335869313,
+     "ci": [
+      -0.04699220808281445,
+      0.00571267635949597
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "ef5395aeb134afb543fc6e84df240ab96013cc069d9d64706b3956bd9578fcda",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.9208902232765208,
+   "f1_without": 0.9276836451762271,
+   "f1_fixed": 0.8970711856850663,
+   "delta_removal": 0.006793421899706331,
+   "delta_fixed": -0.02381903759145454,
+   "dataset": "jakartaresearch/indonews",
+   "seed": 3,
+   "model": "xlm-roberta-base",
+   "n_test": 2000,
+   "n_near": 101,
+   "exact_cluster": {
+    "groups": 1934,
+    "max_group": 67,
+    "non_singleton_rows": 67,
+    "removal": {
+     "mean": 0.006675245512306054,
+     "ci": [
+      -0.0006651715508693395,
+      0.020285884543595874
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.023256888724640917,
+     "ci": [
+      -0.05205290191521882,
+      -0.0031330251773132403
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1924,
+    "max_group": 67,
+    "non_singleton_rows": 85,
+    "removal": {
+     "mean": 0.006751783641625157,
+     "ci": [
+      -0.0006866429809947644,
+      0.02039271179518845
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.02349737170903919,
+     "ci": [
+      -0.052851401103044995,
+      -0.0019747958890536524
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "6dc63813650113ae3356c4de13474cbd859f59d80e11975a15aa64fc41246c61",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.6429056609923826,
+   "f1_without": 0.6163452433924516,
+   "f1_fixed": 0.6298203843139398,
+   "delta_removal": -0.026560417599930997,
+   "delta_fixed": -0.013085276678442725,
+   "dataset": "intanm/indonesian-financial-topic-classification-dataset",
+   "seed": 1,
+   "model": "tfidf_lr",
+   "n_test": 2000,
+   "n_near": 349,
+   "exact_cluster": {
+    "groups": 1966,
+    "max_group": 10,
+    "non_singleton_rows": 56,
+    "removal": {
+     "mean": -0.02670460182984804,
+     "ci": [
+      -0.04115002096158235,
+      -0.012976562624889883
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.013439247150132927,
+     "ci": [
+      -0.04224005813271437,
+      0.017524931203389965
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1961,
+    "max_group": 10,
+    "non_singleton_rows": 66,
+    "removal": {
+     "mean": -0.025985346776085834,
+     "ci": [
+      -0.04106356865625094,
+      -0.011061416573772645
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.013551899185980114,
+     "ci": [
+      -0.04339215584301273,
+      0.01564818388253512
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "31cc9448fb1ae5e2e85c0b63dee9eafd008cf33487d0751e8c01096cb65b2e75"
+  },
+  {
+   "f1_all": 0.6910070723580396,
+   "f1_without": 0.6778787946873664,
+   "f1_fixed": 0.7184296010844337,
+   "delta_removal": -0.01312827767067315,
+   "delta_fixed": 0.027422528726394058,
+   "dataset": "intanm/indonesian-financial-topic-classification-dataset",
+   "seed": 1,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 2000,
+   "n_near": 349,
+   "exact_cluster": {
+    "groups": 1966,
+    "max_group": 10,
+    "non_singleton_rows": 56,
+    "removal": {
+     "mean": -0.013012287645462113,
+     "ci": [
+      -0.02213147131004758,
+      -0.0034099222604103544
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.02577466128526232,
+     "ci": [
+      -0.004366917906601364,
+      0.053354090812886855
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1961,
+    "max_group": 10,
+    "non_singleton_rows": 66,
+    "removal": {
+     "mean": -0.012540310847120416,
+     "ci": [
+      -0.022612805482092886,
+      -0.0018811360871338592
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.026590669043566332,
+     "ci": [
+      -0.003791495882619375,
+      0.05450518379713516
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "945a960cf4c9f5744ff868dd591bfec1a8d1c5a87850e46d7d871ab6b86f8390",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.5216168808865544,
+   "f1_without": 0.5141927979552807,
+   "f1_fixed": 0.531572211670994,
+   "delta_removal": -0.007424082931273723,
+   "delta_fixed": 0.009955330784439553,
+   "dataset": "intanm/indonesian-financial-topic-classification-dataset",
+   "seed": 1,
+   "model": "xlm-roberta-base",
+   "n_test": 2000,
+   "n_near": 349,
+   "exact_cluster": {
+    "groups": 1966,
+    "max_group": 10,
+    "non_singleton_rows": 56,
+    "removal": {
+     "mean": -0.0074466028058844565,
+     "ci": [
+      -0.01644499611410862,
+      0.0020083976226509385
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.010025175925374134,
+     "ci": [
+      -0.007326930133410755,
+      0.026812146130467635
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1961,
+    "max_group": 10,
+    "non_singleton_rows": 66,
+    "removal": {
+     "mean": -0.007282696891854497,
+     "ci": [
+      -0.01704853394642087,
+      0.0037262772674743244
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.010211759036487748,
+     "ci": [
+      -0.006639035634344315,
+      0.0272201959432386
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "6cff5925c1f4f0cd5f8a6b91cd9b79a8a575ba4bb57e35130ddd8dab60626d27",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.652612989397545,
+   "f1_without": 0.6204753561661039,
+   "f1_fixed": 0.6378651333612194,
+   "delta_removal": -0.03213763323144103,
+   "delta_fixed": -0.014747856036325557,
+   "dataset": "intanm/indonesian-financial-topic-classification-dataset",
+   "seed": 2,
+   "model": "tfidf_lr",
+   "n_test": 2000,
+   "n_near": 349,
+   "exact_cluster": {
+    "groups": 1966,
+    "max_group": 10,
+    "non_singleton_rows": 56,
+    "removal": {
+     "mean": -0.03138018608003234,
+     "ci": [
+      -0.053262642994013516,
+      -0.01264030962430438
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.014480165464434737,
+     "ci": [
+      -0.048202826852846145,
+      0.020007674062614535
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1961,
+    "max_group": 10,
+    "non_singleton_rows": 66,
+    "removal": {
+     "mean": -0.030579909133523778,
+     "ci": [
+      -0.0526200840435551,
+      -0.010015828101441597
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.014969692813565775,
+     "ci": [
+      -0.0490598607444156,
+      0.019593889992749546
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "7f29fb9e0b76ecf81820b549350c3b2d58e5f40b6695152ae5cbb9d5bdfc5e08"
+  },
+  {
+   "f1_all": 0.7058123741214367,
+   "f1_without": 0.695221464203555,
+   "f1_fixed": 0.731359973037385,
+   "delta_removal": -0.010590909917881697,
+   "delta_fixed": 0.025547598915948266,
+   "dataset": "intanm/indonesian-financial-topic-classification-dataset",
+   "seed": 2,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 2000,
+   "n_near": 349,
+   "exact_cluster": {
+    "groups": 1966,
+    "max_group": 10,
+    "non_singleton_rows": 56,
+    "removal": {
+     "mean": -0.010500656016559628,
+     "ci": [
+      -0.019870887834490418,
+      -0.0008454920762490211
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.025236699596567987,
+     "ci": [
+      -0.0057647378653614915,
+      0.05344220072800877
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1961,
+    "max_group": 10,
+    "non_singleton_rows": 66,
+    "removal": {
+     "mean": -0.010201541872238346,
+     "ci": [
+      -0.020395433598345444,
+      0.0005619768148471476
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.023858958489387537,
+     "ci": [
+      -0.007728730864895131,
+      0.05105956011997121
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "ad34476136ae451ef51430b0ba4581817a730d58ec5318f8acaada7b11ce3d2e",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.4494170313416972,
+   "f1_without": 0.4463675103571546,
+   "f1_fixed": 0.4877708203419684,
+   "delta_removal": -0.0030495209845425864,
+   "delta_fixed": 0.0383537890002712,
+   "dataset": "intanm/indonesian-financial-topic-classification-dataset",
+   "seed": 2,
+   "model": "xlm-roberta-base",
+   "n_test": 2000,
+   "n_near": 349,
+   "exact_cluster": {
+    "groups": 1966,
+    "max_group": 10,
+    "non_singleton_rows": 56,
+    "removal": {
+     "mean": -0.003068896157308132,
+     "ci": [
+      -0.009464196730486818,
+      0.003641971144144211
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.038289075956577934,
+     "ci": [
+      0.023208322186869947,
+      0.053275668966709475
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1961,
+    "max_group": 10,
+    "non_singleton_rows": 66,
+    "removal": {
+     "mean": -0.0028281753092121516,
+     "ci": [
+      -0.009445533892816448,
+      0.004782966400978423
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.03809664909306436,
+     "ci": [
+      0.023323144848924365,
+      0.05304860945059425
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "8c6c513c8bcbb73f1ba1b26109065be8f4378c320e9e5bd76bfa563a0c93d38b",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.6465802267441947,
+   "f1_without": 0.6171388912069475,
+   "f1_fixed": 0.6438292549007174,
+   "delta_removal": -0.02944133553724715,
+   "delta_fixed": -0.002750971843477279,
+   "dataset": "intanm/indonesian-financial-topic-classification-dataset",
+   "seed": 3,
+   "model": "tfidf_lr",
+   "n_test": 2000,
+   "n_near": 349,
+   "exact_cluster": {
+    "groups": 1966,
+    "max_group": 10,
+    "non_singleton_rows": 56,
+    "removal": {
+     "mean": -0.03016464915422,
+     "ci": [
+      -0.05151208549010775,
+      -0.010060360532922672
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.003245113411834736,
+     "ci": [
+      -0.036263629075791746,
+      0.03038321497824127
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1961,
+    "max_group": 10,
+    "non_singleton_rows": 66,
+    "removal": {
+     "mean": -0.02918324746696509,
+     "ci": [
+      -0.05110901039486362,
+      -0.007900929336218691
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.0033746931331842677,
+     "ci": [
+      -0.036187846361267616,
+      0.029765887941670646
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "9daa230f1fce699b060784cae32ec0a22c8900d52f76c7cb72160c42652eb887"
+  },
+  {
+   "f1_all": 0.6986648468749761,
+   "f1_without": 0.695590121766759,
+   "f1_fixed": 0.7151302797671313,
+   "delta_removal": -0.003074725108217047,
+   "delta_fixed": 0.016465432892155185,
+   "dataset": "intanm/indonesian-financial-topic-classification-dataset",
+   "seed": 3,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 2000,
+   "n_near": 349,
+   "exact_cluster": {
+    "groups": 1966,
+    "max_group": 10,
+    "non_singleton_rows": 56,
+    "removal": {
+     "mean": -0.003018695636400256,
+     "ci": [
+      -0.014326821061262271,
+      0.0098127756788267
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.016685006784677464,
+     "ci": [
+      -0.01167279845550647,
+      0.046427295426833985
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1961,
+    "max_group": 10,
+    "non_singleton_rows": 66,
+    "removal": {
+     "mean": -0.002797742355149235,
+     "ci": [
+      -0.015052518094521525,
+      0.012562066884633063
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.01738615523781046,
+     "ci": [
+      -0.012571664828522433,
+      0.047475635556141225
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "f8fe41f8dcafb2d9d575d4c956c647e42d20766e4fc06fcd4e6a2cd800c9bee0",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.46279272979150043,
+   "f1_without": 0.45967877694697573,
+   "f1_fixed": 0.4977984208786995,
+   "delta_removal": -0.0031139528445247033,
+   "delta_fixed": 0.03500569108719909,
+   "dataset": "intanm/indonesian-financial-topic-classification-dataset",
+   "seed": 3,
+   "model": "xlm-roberta-base",
+   "n_test": 2000,
+   "n_near": 349,
+   "exact_cluster": {
+    "groups": 1966,
+    "max_group": 10,
+    "non_singleton_rows": 56,
+    "removal": {
+     "mean": -0.003321115317418359,
+     "ci": [
+      -0.011980379787503595,
+      0.006058692064874338
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.035256162724580896,
+     "ci": [
+      0.017137092607266584,
+      0.053185275080244655
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1961,
+    "max_group": 10,
+    "non_singleton_rows": 66,
+    "removal": {
+     "mean": -0.002982937494444876,
+     "ci": [
+      -0.011901203640913832,
+      0.006729379567656059
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.035236296820547436,
+     "ci": [
+      0.017809539561044568,
+      0.05266027289057924
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "61e847cfce3c66d88239b3242b1682ca3d03cee4b8858b13771ab605843f83f2",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.5689278625352352,
+   "f1_without": 0.564199335174465,
+   "f1_fixed": 0.5584757572907671,
+   "delta_removal": -0.004728527360770229,
+   "delta_fixed": -0.010452105244468046,
+   "dataset": "muhammadravi251001/tydiqaid-nli",
+   "seed": 1,
+   "model": "tfidf_lr",
+   "n_test": 1710,
+   "n_near": 610,
+   "exact_cluster": {
+    "groups": 1570,
+    "max_group": 2,
+    "non_singleton_rows": 280,
+    "removal": {
+     "mean": -0.004692705460861549,
+     "ci": [
+      -0.020753595244566957,
+      0.01238207665303966
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.010794662496569522,
+     "ci": [
+      -0.03811174913417607,
+      0.01650974305598571
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 803,
+    "max_group": 10,
+    "non_singleton_rows": 1710,
+    "removal": {
+     "mean": -0.004843849447412463,
+     "ci": [
+      -0.013902271361284926,
+      0.003937789425953123
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.010249360201776083,
+     "ci": [
+      -0.021651948287891097,
+      0.001495384936086017
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "b33d0e29c91cfc9a03f7de8cb06fd3ecef196b4c988d8b543a23f5402e062380"
+  },
+  {
+   "f1_all": 0.3933838056552182,
+   "f1_without": 0.4029797266037081,
+   "f1_fixed": 0.4607058014999549,
+   "delta_removal": 0.009595920948489933,
+   "delta_fixed": 0.06732199584473669,
+   "dataset": "muhammadravi251001/tydiqaid-nli",
+   "seed": 1,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 1710,
+   "n_near": 610,
+   "exact_cluster": {
+    "groups": 1570,
+    "max_group": 2,
+    "non_singleton_rows": 280,
+    "removal": {
+     "mean": 0.00959700526707373,
+     "ci": [
+      -0.0031323411101652054,
+      0.02234078539784189
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.06704159987969502,
+     "ci": [
+      0.047412369543442995,
+      0.08646516980301971
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 803,
+    "max_group": 10,
+    "non_singleton_rows": 1710,
+    "removal": {
+     "mean": 0.009540915724961145,
+     "ci": [
+      -0.001045399100690554,
+      0.02059381667045863
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.0669901679662224,
+     "ci": [
+      0.05492637926058525,
+      0.07925297055813349
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "3d4c81394bc9e928c9afde31f72f8f884455deb82b8b4d678f679c5a79f31e0d",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.3333333333333333,
+   "f1_without": 0.3333333333333333,
+   "f1_fixed": 0.4794880917418163,
+   "delta_removal": 0.0,
+   "delta_fixed": 0.14615475840848297,
+   "dataset": "muhammadravi251001/tydiqaid-nli",
+   "seed": 1,
+   "model": "xlm-roberta-base",
+   "n_test": 1710,
+   "n_near": 610,
+   "exact_cluster": {
+    "groups": 1570,
+    "max_group": 2,
+    "non_singleton_rows": 280,
+    "removal": {
+     "mean": -6.296540234871103e-05,
+     "ci": [
+      -0.007451027752056823,
+      0.0073177782593820614
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.14599339208568238,
+     "ci": [
+      0.12158704500453456,
+      0.1712773550800288
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 803,
+    "max_group": 10,
+    "non_singleton_rows": 1710,
+    "removal": {
+     "mean": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.14601905850062347,
+     "ci": [
+      0.13760522975677014,
+      0.1538521473134255
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "da742d914b8b30ef019fb96057a403bcf65276ebd28dd04e0fd2938a11e718c9",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.5737442218798151,
+   "f1_without": 0.5677928317303755,
+   "f1_fixed": 0.5627989057052079,
+   "delta_removal": -0.005951390149439573,
+   "delta_fixed": -0.010945316174607256,
+   "dataset": "muhammadravi251001/tydiqaid-nli",
+   "seed": 2,
+   "model": "tfidf_lr",
+   "n_test": 1710,
+   "n_near": 610,
+   "exact_cluster": {
+    "groups": 1570,
+    "max_group": 2,
+    "non_singleton_rows": 280,
+    "removal": {
+     "mean": -0.006192084341931619,
+     "ci": [
+      -0.022500945326531303,
+      0.008641577819648326
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.01104364753470767,
+     "ci": [
+      -0.03832178034533512,
+      0.017462880536120523
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 803,
+    "max_group": 10,
+    "non_singleton_rows": 1710,
+    "removal": {
+     "mean": -0.005986089594653918,
+     "ci": [
+      -0.015746543339521475,
+      0.0034315769200605425
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.010918241451094317,
+     "ci": [
+      -0.02433592720436391,
+      0.002450949121674649
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "c5ff3e387a2132d923a9c24e1b6904a15c9d9a9af105c96462735f149ad3888e"
+  },
+  {
+   "f1_all": 0.48771508306365347,
+   "f1_without": 0.49231871886945444,
+   "f1_fixed": 0.39860782335195705,
+   "delta_removal": 0.004603635805800976,
+   "delta_fixed": -0.08910725971169642,
+   "dataset": "muhammadravi251001/tydiqaid-nli",
+   "seed": 2,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 1710,
+   "n_near": 610,
+   "exact_cluster": {
+    "groups": 1570,
+    "max_group": 2,
+    "non_singleton_rows": 280,
+    "removal": {
+     "mean": 0.004096102074977428,
+     "ci": [
+      -0.01268397903257191,
+      0.019992387149167692
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.0891839780614181,
+     "ci": [
+      -0.11007741644908083,
+      -0.06683152831431158
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 803,
+    "max_group": 10,
+    "non_singleton_rows": 1710,
+    "removal": {
+     "mean": 0.004553892169999652,
+     "ci": [
+      -0.006611817695485148,
+      0.014948642132095399
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.08895911898904368,
+     "ci": [
+      -0.1024303232234718,
+      -0.07618023439854542
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "27905dade5276776f2eb49b91dbb1c9c3d4fac0c414861bbe1ad71db64fa7de1",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.3333333333333333,
+   "f1_without": 0.3333333333333333,
+   "f1_fixed": 0.3333333333333333,
+   "delta_removal": 0.0,
+   "delta_fixed": 0.0,
+   "dataset": "muhammadravi251001/tydiqaid-nli",
+   "seed": 2,
+   "model": "xlm-roberta-base",
+   "n_test": 1710,
+   "n_near": 610,
+   "exact_cluster": {
+    "groups": 1570,
+    "max_group": 2,
+    "non_singleton_rows": 280,
+    "removal": {
+     "mean": -6.296540234871103e-05,
+     "ci": [
+      -0.007451027752056823,
+      0.0073177782593820614
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 803,
+    "max_group": 10,
+    "non_singleton_rows": 1710,
+    "removal": {
+     "mean": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "1eb0b635408b1bde18b76d74a0786132a7ba540562b6f5904defd23f92d618ff",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.5694398640336413,
+   "f1_without": 0.5699569956995699,
+   "f1_fixed": 0.5617523874264037,
+   "delta_removal": 0.000517131665928594,
+   "delta_fixed": -0.0076874766072376755,
+   "dataset": "muhammadravi251001/tydiqaid-nli",
+   "seed": 3,
+   "model": "tfidf_lr",
+   "n_test": 1710,
+   "n_near": 610,
+   "exact_cluster": {
+    "groups": 1570,
+    "max_group": 2,
+    "non_singleton_rows": 280,
+    "removal": {
+     "mean": 0.0003823639318959869,
+     "ci": [
+      -0.015515438414261484,
+      0.016207349362955613
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.007936141763369672,
+     "ci": [
+      -0.036175671295221895,
+      0.018382165071277167
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 803,
+    "max_group": 10,
+    "non_singleton_rows": 1710,
+    "removal": {
+     "mean": 0.0004701720703779771,
+     "ci": [
+      -0.009085219213984521,
+      0.010113512490402593
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.007631424203015623,
+     "ci": [
+      -0.020020203342437044,
+      0.0046143746148740545
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "7ab1a8cabfa9c2b5a5fb2905ae8c72e454b2bae59aca04daedb60f5e1ba6deaf"
+  },
+  {
+   "f1_all": 0.40652441716821675,
+   "f1_without": 0.4082199877419227,
+   "f1_fixed": 0.39306126334899755,
+   "delta_removal": 0.0016955705737059512,
+   "delta_fixed": -0.013463153819219198,
+   "dataset": "muhammadravi251001/tydiqaid-nli",
+   "seed": 3,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 1710,
+   "n_near": 610,
+   "exact_cluster": {
+    "groups": 1570,
+    "max_group": 2,
+    "non_singleton_rows": 280,
+    "removal": {
+     "mean": 0.001633639717500862,
+     "ci": [
+      -0.011782466154851304,
+      0.01617482943121628
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.013442331721703159,
+     "ci": [
+      -0.02564334850664321,
+      -0.0019220862416819001
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 803,
+    "max_group": 10,
+    "non_singleton_rows": 1710,
+    "removal": {
+     "mean": 0.0017065349798400945,
+     "ci": [
+      -0.010967310381489095,
+      0.013205370137261477
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.013318219876475804,
+     "ci": [
+      -0.023238536328871618,
+      -0.0041002542173332575
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "325260226d271c480fb2c3153f2d30cad8a3b77bdddbb0a9625c7e1477a4a03a",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.3333333333333333,
+   "f1_without": 0.3333333333333333,
+   "f1_fixed": 0.4053865215095259,
+   "delta_removal": 0.0,
+   "delta_fixed": 0.0720531881761926,
+   "dataset": "muhammadravi251001/tydiqaid-nli",
+   "seed": 3,
+   "model": "xlm-roberta-base",
+   "n_test": 1710,
+   "n_near": 610,
+   "exact_cluster": {
+    "groups": 1570,
+    "max_group": 2,
+    "non_singleton_rows": 280,
+    "removal": {
+     "mean": -6.296540234871103e-05,
+     "ci": [
+      -0.007451027752056823,
+      0.0073177782593820614
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.07202353753658725,
+     "ci": [
+      0.05380389021832543,
+      0.08986765319934119
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 803,
+    "max_group": 10,
+    "non_singleton_rows": 1710,
+    "removal": {
+     "mean": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": 0.0719496413160783,
+     "ci": [
+      0.05977465834126332,
+      0.08493611514353631
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "1a5e5363d0fbc1b25e446af3e9e76c38f5f99ea838872433046ee34b210f9b01",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.7152280995192793,
+   "f1_without": 0.6820367158623079,
+   "f1_fixed": 0.7033741435790016,
+   "delta_removal": -0.033191383656971496,
+   "delta_fixed": -0.011853955940277716,
+   "dataset": "KidzRizal/twitter-sentiment-analysis",
+   "seed": 1,
+   "model": "tfidf_lr",
+   "n_test": 2000,
+   "n_near": 262,
+   "exact_cluster": {
+    "groups": 1950,
+    "max_group": 5,
+    "non_singleton_rows": 86,
+    "removal": {
+     "mean": -0.03322491828330064,
+     "ci": [
+      -0.04037163572661263,
+      -0.02608286559107936
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.011689443857637948,
+     "ci": [
+      -0.030391241982075913,
+      0.0071407056922931054
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1900,
+    "max_group": 12,
+    "non_singleton_rows": 153,
+    "removal": {
+     "mean": -0.03320850569978678,
+     "ci": [
+      -0.042258050188958764,
+      -0.02455151053452448
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.011956858632120074,
+     "ci": [
+      -0.030674737843240436,
+      0.006570284502110339
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "3ac46bee512ce91625a44108061444698a8652f0ab4873ac27af14a8cefafa9c"
+  },
+  {
+   "f1_all": 0.7930510485944205,
+   "f1_without": 0.7712697631985111,
+   "f1_fixed": 0.7758749059315005,
+   "delta_removal": -0.0217812853959094,
+   "delta_fixed": -0.017176142662920002,
+   "dataset": "KidzRizal/twitter-sentiment-analysis",
+   "seed": 1,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 2000,
+   "n_near": 262,
+   "exact_cluster": {
+    "groups": 1950,
+    "max_group": 5,
+    "non_singleton_rows": 86,
+    "removal": {
+     "mean": -0.021778689382805482,
+     "ci": [
+      -0.028300581157070515,
+      -0.015043021356027135
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.017133605326431628,
+     "ci": [
+      -0.032445633647451164,
+      -0.002266979257986945
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1900,
+    "max_group": 12,
+    "non_singleton_rows": 153,
+    "removal": {
+     "mean": -0.021726877968673355,
+     "ci": [
+      -0.029499680364683912,
+      -0.014471522472420803
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.017316976048239605,
+     "ci": [
+      -0.033261267300759914,
+      -0.0016081934869118287
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "2d67acb6bd24505ed82cd72304b64141bd7658004ef528e806fe3db9476ba3ee",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.6848388445230249,
+   "f1_without": 0.6598827291006811,
+   "f1_fixed": 0.6341621395164666,
+   "delta_removal": -0.024956115422343772,
+   "delta_fixed": -0.0506767050065583,
+   "dataset": "KidzRizal/twitter-sentiment-analysis",
+   "seed": 1,
+   "model": "xlm-roberta-base",
+   "n_test": 2000,
+   "n_near": 262,
+   "exact_cluster": {
+    "groups": 1950,
+    "max_group": 5,
+    "non_singleton_rows": 86,
+    "removal": {
+     "mean": -0.02500187637570939,
+     "ci": [
+      -0.03358317317604746,
+      -0.01623046430385805
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.051163137657637525,
+     "ci": [
+      -0.07202754930483567,
+      -0.031150207816344783
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1900,
+    "max_group": 12,
+    "non_singleton_rows": 153,
+    "removal": {
+     "mean": -0.024887920436280304,
+     "ci": [
+      -0.035458627235262205,
+      -0.015431926531315341
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.05076221654516819,
+     "ci": [
+      -0.07223582703365772,
+      -0.029886095457862718
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "ca3be7c281ce44b5695177631978db1e0cb50c4b1b83af84b83096fb40fbe720",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.716548696809398,
+   "f1_without": 0.6848002406819296,
+   "f1_fixed": 0.6968828153294573,
+   "delta_removal": -0.03174845612746846,
+   "delta_fixed": -0.01966588147994075,
+   "dataset": "KidzRizal/twitter-sentiment-analysis",
+   "seed": 2,
+   "model": "tfidf_lr",
+   "n_test": 2000,
+   "n_near": 262,
+   "exact_cluster": {
+    "groups": 1950,
+    "max_group": 5,
+    "non_singleton_rows": 86,
+    "removal": {
+     "mean": -0.0318636341523164,
+     "ci": [
+      -0.03957730856506828,
+      -0.024190785871451084
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.01997632885541916,
+     "ci": [
+      -0.03823863800857513,
+      -0.0012286156181640293
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1900,
+    "max_group": 12,
+    "non_singleton_rows": 153,
+    "removal": {
+     "mean": -0.031661653540101455,
+     "ci": [
+      -0.04149896083071356,
+      -0.022706112404061552
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.019664688327661863,
+     "ci": [
+      -0.0385913401404427,
+      -0.0016179093714032318
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "ea1a7628ef1dc1567437f08d4fdc8a98d9b0b34879d749c7ffcfa7d9e68596c5"
+  },
+  {
+   "f1_all": 0.7881916198758225,
+   "f1_without": 0.7647774268638399,
+   "f1_fixed": 0.7787875073988939,
+   "delta_removal": -0.023414193011982665,
+   "delta_fixed": -0.009404112476928628,
+   "dataset": "KidzRizal/twitter-sentiment-analysis",
+   "seed": 2,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 2000,
+   "n_near": 262,
+   "exact_cluster": {
+    "groups": 1950,
+    "max_group": 5,
+    "non_singleton_rows": 86,
+    "removal": {
+     "mean": -0.023532945215012188,
+     "ci": [
+      -0.030168217320000006,
+      -0.017306459129561594
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.009561758561163902,
+     "ci": [
+      -0.025343173667973718,
+      0.007114675842892625
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1900,
+    "max_group": 12,
+    "non_singleton_rows": 153,
+    "removal": {
+     "mean": -0.02337519928490879,
+     "ci": [
+      -0.03100580558532444,
+      -0.015585792490732197
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.00934442277200065,
+     "ci": [
+      -0.02717358868437386,
+      0.007815799500373947
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "9fb25e5a5355d26c23ab1302dbfc87f9d4e00aa2d1dbc620525b3a421c20651a",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.6460835867403211,
+   "f1_without": 0.6281164338545261,
+   "f1_fixed": 0.1770106500183621,
+   "delta_removal": -0.01796715288579498,
+   "delta_fixed": -0.46907293672195893,
+   "dataset": "KidzRizal/twitter-sentiment-analysis",
+   "seed": 2,
+   "model": "xlm-roberta-base",
+   "n_test": 2000,
+   "n_near": 262,
+   "exact_cluster": {
+    "groups": 1950,
+    "max_group": 5,
+    "non_singleton_rows": 86,
+    "removal": {
+     "mean": -0.018030643360196313,
+     "ci": [
+      -0.028268854009280624,
+      -0.008072443951308184
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.4691431463798225,
+     "ci": [
+      -0.4917016554272181,
+      -0.44659991351983175
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1900,
+    "max_group": 12,
+    "non_singleton_rows": 153,
+    "removal": {
+     "mean": -0.01782747992603922,
+     "ci": [
+      -0.03064379292243803,
+      -0.005599326548416701
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.4688690713131828,
+     "ci": [
+      -0.4923878841591562,
+      -0.44460411204760486
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "3cead88bee3647c992deeeaa22b73f0649e0525c657a01cec920167d7ec60a58",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  },
+  {
+   "f1_all": 0.7254349240981752,
+   "f1_without": 0.691636141421306,
+   "f1_fixed": 0.7105772613312982,
+   "delta_removal": -0.0337987826768692,
+   "delta_fixed": -0.014857662766877056,
+   "dataset": "KidzRizal/twitter-sentiment-analysis",
+   "seed": 3,
+   "model": "tfidf_lr",
+   "n_test": 2000,
+   "n_near": 262,
+   "exact_cluster": {
+    "groups": 1950,
+    "max_group": 5,
+    "non_singleton_rows": 86,
+    "removal": {
+     "mean": -0.03388942636076692,
+     "ci": [
+      -0.0408573385696406,
+      -0.027039246586276156
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.014362035327523361,
+     "ci": [
+      -0.032675004444048035,
+      0.004444525735015602
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1900,
+    "max_group": 12,
+    "non_singleton_rows": 153,
+    "removal": {
+     "mean": -0.03381376326765314,
+     "ci": [
+      -0.0428062510804325,
+      -0.02590416329691377
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.015138698871777823,
+     "ci": [
+      -0.03381601915687856,
+      0.0031596897246714594
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "21f7a32d055cdb61c8f715d3176c5b01d96f47298fefaf7447aed0001a2dc3be"
+  },
+  {
+   "f1_all": 0.7771081765979281,
+   "f1_without": 0.7529250638001797,
+   "f1_fixed": 0.7676339238188774,
+   "delta_removal": -0.02418311279774843,
+   "delta_fixed": -0.009474252779050674,
+   "dataset": "KidzRizal/twitter-sentiment-analysis",
+   "seed": 3,
+   "model": "indobenchmark/indobert-base-p1",
+   "n_test": 2000,
+   "n_near": 262,
+   "exact_cluster": {
+    "groups": 1950,
+    "max_group": 5,
+    "non_singleton_rows": 86,
+    "removal": {
+     "mean": -0.02431691990464853,
+     "ci": [
+      -0.030845940248456036,
+      -0.01814493920634626
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.009395222703570159,
+     "ci": [
+      -0.02532853431227617,
+      0.007492361052728972
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1900,
+    "max_group": 12,
+    "non_singleton_rows": 153,
+    "removal": {
+     "mean": -0.0241830533689615,
+     "ci": [
+      -0.03200962398949082,
+      -0.01701462840404197
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.009830296511373347,
+     "ci": [
+      -0.027359932816480192,
+      0.006713794984670366
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "223d051186f011609abf7e564b49f96c603f2795116857955a83553e76e4efef",
+   "model_revision": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2"
+  },
+  {
+   "f1_all": 0.6794139727580412,
+   "f1_without": 0.6521362293308585,
+   "f1_fixed": 0.6639297564134184,
+   "delta_removal": -0.0272777434271827,
+   "delta_fixed": -0.015484216344622714,
+   "dataset": "KidzRizal/twitter-sentiment-analysis",
+   "seed": 3,
+   "model": "xlm-roberta-base",
+   "n_test": 2000,
+   "n_near": 262,
+   "exact_cluster": {
+    "groups": 1950,
+    "max_group": 5,
+    "non_singleton_rows": 86,
+    "removal": {
+     "mean": -0.027412339992724643,
+     "ci": [
+      -0.03656069441636992,
+      -0.018464361350057145
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.015419766189004978,
+     "ci": [
+      -0.03258859344230789,
+      0.0019128930129220095
+     ],
+     "resamples": 2000
+    }
+   },
+   "near_cluster": {
+    "groups": 1900,
+    "max_group": 12,
+    "non_singleton_rows": 153,
+    "removal": {
+     "mean": -0.027184277586507315,
+     "ci": [
+      -0.038871241712747695,
+      -0.01677156649795464
+     ],
+     "resamples": 2000
+    },
+    "fixed": {
+     "mean": -0.015657488447357232,
+     "ci": [
+      -0.03494262463598498,
+      0.0036046081232356283
+     ],
+     "resamples": 2000
+    }
+   },
+   "pred_sha": "ba56379c4e1194e2bcc68eb41e4b2a479ca6a2b240303c25e7bd3231fc4c3572",
+   "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089"
+  }
+ ]
+}
