@@ -1,15 +1,19 @@
 # Benchmark integrity in Indonesian NLP: code and Online Resource 1
 
-Code and numerical evidence for the article *Benchmark integrity in Indonesian NLP: An empirical audit of 17 classification and inference datasets* (Faried Effendy, Universitas Airlangga; submitted to Language Resources and Evaluation).
+Code and numerical evidence for the article *Benchmark integrity in Indonesian NLP: An empirical audit of 17 classification and inference datasets* (manuscript in preparation; corresponding author Faried Effendy, Universitas Airlangga).
 
 ## What is here
 
 - `online_resource_1/` numerical outputs behind the tables and figures: matched-index IndoBERT/TF-IDF aggregates and per-seed values, cluster-bootstrap results, matched-budget table, threshold sensitivity, fixed-label sensitivity, dataset revision manifest (full Hugging Face commit identifiers), Parquet file hashes, and the licence recheck of SNLI and its Indonesian translation. `summarise_results.py` regenerates the observed score contrasts from the CSV files.
 - `code/` scripts used in the study. `validate.py` with `specs.json` refits the five pinned-revision TF-IDF analyses and the cluster bootstrap; `run_matched_bert.py` with `frozen_matched_manifest.json` reruns the nine matched-index IndoBERT/TF-IDF pairs (needs a CUDA GPU); `fixed_label_sensitivity.py` recomputes the fixed-label check; `historical/` keeps the original audit and control scripts as run, not as a fully reproducible historical environment.
+- `controlled_test/` the controlled-composition test on financial topic: frozen design, script, all 160 fits and per-item predictions.
+- `clean_splits/` duplicate-clean training splits for the five follow-up datasets, as row numbers.
+- `data_checks/` counts of truncated and empty texts, candidate-group sizes and related checks.
+- `human_rating/` protocol, rater guide, sampled pairs as row numbers and round 1 aggregates.
 
 ## What is not here
 
-No source dataset text is redistributed. The datasets are public on the Hugging Face hub and are fetched at the pinned revisions listed in `online_resource_1/dataset_revisions.csv`. Row indices are frozen and hashed in `frozen_matched_manifest.json`; per-item prediction arrays, model weights and the historical IndoBERT predictions are not included. `fixed_label_sensitivity.py` needs the archived prediction arrays, which are available from the corresponding author on request; its aggregate output is in `online_resource_1/fixed_label_sensitivity.csv`. There are no human ratings in this repository; the article reports no human validation.
+No source dataset text is redistributed. The datasets are public on the Hugging Face hub and are fetched at the pinned revisions listed in `online_resource_1/dataset_revisions.csv`. Row indices are frozen and hashed in `frozen_matched_manifest.json`; model weights, the per-item predictions of the matched-index runs and the historical IndoBERT predictions are not included. Per-item predictions are included for the controlled test only. `fixed_label_sensitivity.py` needs the archived prediction arrays, which are available from the corresponding author on request; its aggregate output is in `online_resource_1/fixed_label_sensitivity.csv`. The individual human ratings are not in this repository.
 
 ## Running
 
@@ -21,8 +25,8 @@ Check each dataset's licence before reusing its text. SNLI-ID (`genta-tech/snli_
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Numerical files in `online_resource_1/`: CC BY 4.0.
+Code: MIT (see `LICENSE`). Numerical files in `online_resource_1/`, `controlled_test/`, `clean_splits/`, `data_checks/` and `human_rating/`, and the documentation there: CC BY 4.0. The class indices in `controlled_test/prediksi.npz` come from the source dataset, whose own licence applies to them.
 
 ## Citation
 
-Effendy, F. Benchmark integrity in Indonesian NLP: An empirical audit of 17 classification and inference datasets. Language Resources and Evaluation (under review).
+Effendy, F. Benchmark integrity in Indonesian NLP: An empirical audit of 17 classification and inference datasets. Manuscript in preparation.
