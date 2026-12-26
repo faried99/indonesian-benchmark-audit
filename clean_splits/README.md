@@ -14,4 +14,4 @@ One JSON file for each of the five follow-up datasets. No text is included. Row 
 
 To rebuild the files:
 
-    PYTHONPATH=code python clean_splits/clean_split.py OUT_DIR
+    python code/clean_split.py OUT_DIR
