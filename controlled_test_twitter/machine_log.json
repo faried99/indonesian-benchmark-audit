@@ -1,0 +1,98 @@
+[
+ {
+  "machine": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "minutes": 27.1,
+  "fits": 20
+ },
+ {
+  "machine": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "minutes": 26.9,
+  "fits": 20
+ },
+ {
+  "machine": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "minutes": 26.9,
+  "fits": 20
+ },
+ {
+  "machine": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "minutes": 26.9,
+  "fits": 20
+ },
+ {
+  "machine": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "minutes": 26.8,
+  "fits": 20
+ },
+ {
+  "machine": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "minutes": 26.9,
+  "fits": 20
+ },
+ {
+  "machine": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "minutes": 26.9,
+  "fits": 20
+ },
+ {
+  "machine": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "minutes": 27.0,
+  "fits": 20
+ }
+]

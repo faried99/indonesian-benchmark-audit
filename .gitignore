@@ -8,3 +8,4 @@ __pycache__/
 results/
 private_*
 !controlled_test/prediksi.npz
+!controlled_test_twitter/prediksi.npz
