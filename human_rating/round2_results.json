@@ -1,0 +1,253 @@
+{
+ "n_pairs": 100,
+ "q1": {
+  "percent_agreement": 0.73,
+  "kappa_four_classes": 0.5054945054945054,
+  "kappa_four_classes_ci95": [
+   0.36107048211566545,
+   0.6455718159671663
+  ],
+  "kappa_same_vs_other": 0.6655518394648828,
+  "ac1": 0.6303015780645603,
+  "ac1_ci95": [
+   0.4978374503917203,
+   0.7537542685484431
+  ],
+  "rater1": {
+   "BEDA": 20,
+   "MIRIP": 24,
+   "SAMA": 56
+  },
+  "rater2": {
+   "BEDA": 9,
+   "MIRIP": 23,
+   "SAMA": 68
+  },
+  "disagreements_by_stratum": {
+   "B70": 2,
+   "B80": 5,
+   "B90": 7,
+   "B95": 12,
+   "NEG": 1
+  },
+  "disagreements_by_dataset": {
+   "KidzRizal/twitter-sentiment-analysis": 4,
+   "intanm/indonesian-financial-topic-classification-dataset": 1,
+   "jakartaresearch/google-play-review": 6,
+   "jakartaresearch/indonews": 7,
+   "muhammadravi251001/tydiqaid-nli": 9
+  }
+ },
+ "q2": {
+  "percent_agreement": 0.91,
+  "kappa": 0.605263157894737,
+  "ac1": 0.8985601172194202,
+  "dataset_labels_equal": {
+   "rater1": {
+    "RAGU": [
+     3,
+     8
+    ],
+    "TIDAK": [
+     0,
+     7
+    ],
+    "YA": [
+     73,
+     85
+    ]
+   },
+   "rater2": {
+    "TIDAK": [
+     1,
+     10
+    ],
+    "YA": [
+     75,
+     90
+    ]
+   }
+  }
+ },
+ "controls": {
+  "EXACT": {
+   "rater1": {
+    "SAMA": 10
+   },
+   "rater2": {
+    "SAMA": 10
+   }
+  },
+  "NEG": {
+   "rater1": {
+    "BEDA": 10
+   },
+   "rater2": {
+    "BEDA": 9,
+    "MIRIP": 1
+   }
+  }
+ },
+ "candidate_precision_cosine_090": {
+  "KidzRizal/twitter-sentiment-analysis": {
+   "both_raters_same": 8,
+   "pairs": 12,
+   "rater1_same": [
+    10,
+    12,
+    0.8333333333333334,
+    0.5519636426153274,
+    0.9530358523851776
+   ],
+   "rater1_same_or_similar": [
+    11,
+    12,
+    0.9166666666666666,
+    0.6461140782014047,
+    0.9851352905492264
+   ],
+   "rater2_same": [
+    8,
+    12,
+    0.6666666666666666,
+    0.3906175873976139,
+    0.8618821601026385
+   ],
+   "rater2_same_or_similar": [
+    12,
+    12,
+    1.0,
+    0.7574992425007574,
+    1.0
+   ]
+  },
+  "intanm/indonesian-financial-topic-classification-dataset": {
+   "both_raters_same": 10,
+   "pairs": 12,
+   "rater1_same": [
+    10,
+    12,
+    0.8333333333333334,
+    0.5519636426153274,
+    0.9530358523851776
+   ],
+   "rater1_same_or_similar": [
+    12,
+    12,
+    1.0,
+    0.7574992425007574,
+    1.0
+   ],
+   "rater2_same": [
+    10,
+    12,
+    0.8333333333333334,
+    0.5519636426153274,
+    0.9530358523851776
+   ],
+   "rater2_same_or_similar": [
+    12,
+    12,
+    1.0,
+    0.7574992425007574,
+    1.0
+   ]
+  },
+  "jakartaresearch/google-play-review": {
+   "both_raters_same": 9,
+   "pairs": 12,
+   "rater1_same": [
+    9,
+    12,
+    0.75,
+    0.46768966087934005,
+    0.9110599603710386
+   ],
+   "rater1_same_or_similar": [
+    12,
+    12,
+    1.0,
+    0.7574992425007574,
+    1.0
+   ],
+   "rater2_same": [
+    12,
+    12,
+    1.0,
+    0.7574992425007574,
+    1.0
+   ],
+   "rater2_same_or_similar": [
+    12,
+    12,
+    1.0,
+    0.7574992425007574,
+    1.0
+   ]
+  },
+  "jakartaresearch/indonews": {
+   "both_raters_same": 5,
+   "pairs": 12,
+   "rater1_same": [
+    5,
+    12,
+    0.4166666666666667,
+    0.19325746190524656,
+    0.6804926643446272
+   ],
+   "rater1_same_or_similar": [
+    12,
+    12,
+    1.0,
+    0.7574992425007574,
+    1.0
+   ],
+   "rater2_same": [
+    9,
+    12,
+    0.75,
+    0.46768966087934005,
+    0.9110599603710386
+   ],
+   "rater2_same_or_similar": [
+    12,
+    12,
+    1.0,
+    0.7574992425007574,
+    1.0
+   ]
+  },
+  "muhammadravi251001/tydiqaid-nli": {
+   "both_raters_same": 7,
+   "pairs": 16,
+   "rater1_same": [
+    7,
+    16,
+    0.4375,
+    0.2309836333518552,
+    0.6682180439322347
+   ],
+   "rater1_same_or_similar": [
+    7,
+    16,
+    0.4375,
+    0.2309836333518552,
+    0.6682180439322347
+   ],
+   "rater2_same": [
+    7,
+    16,
+    0.4375,
+    0.2309836333518552,
+    0.6682180439322347
+   ],
+   "rater2_same_or_similar": [
+    16,
+    16,
+    1.0,
+    0.8063865817272802,
+    1.0
+   ]
+  }
+ }
+}
