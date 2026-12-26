@@ -1,0 +1,681 @@
+[
+ {
+  "dataset": "jakartaresearch/google-play-review",
+  "n_train": 7028,
+  "n_eval": 3012,
+  "tokens_eval": {
+   "indobert": {
+    "n": 3012,
+    "median_tokens": 7.0,
+    "over_64": 81,
+    "over_256": 2
+   },
+   "xlmr": {
+    "n": 3012,
+    "median_tokens": 7.0,
+    "over_64": 90,
+    "over_256": 2
+   }
+  },
+  "tokens_train": {
+   "indobert": {
+    "n": 7028,
+    "median_tokens": 7.0,
+    "over_64": 152,
+    "over_256": 5
+   },
+   "xlmr": {
+    "n": 7028,
+    "median_tokens": 7.0,
+    "over_64": 170,
+    "over_256": 7
+   }
+  },
+  "features": {
+   "empty_eval": 26,
+   "empty_train": 45,
+   "zero_vector_eval": 34,
+   "exact": 976,
+   "exact_zero_vector": 26,
+   "exact_empty": 26,
+   "labels_of_empty_train": 2
+  },
+  "ties_0.99": {
+   "items": 967,
+   "tied": 860,
+   "first_same": 939,
+   "any_same": 958,
+   "all_same": 475
+  },
+  "clusters": {
+   "exact": 2229,
+   "near": 2157,
+   "largest_exact": 216,
+   "largest_near": 219,
+   "singletons": 2023
+  },
+  "classes": {
+   "train": [
+    1141,
+    5887
+   ],
+   "train_twins": [
+    52,
+    2253
+   ],
+   "eval": [
+    480,
+    2532
+   ],
+   "eval_near": [
+    27,
+    1058
+   ]
+  },
+  "length_train_median": {
+   "twins": 7.0,
+   "others": 38.0
+  },
+  "fit": {
+   "f1": 0.852562728708753,
+   "f1_free": 0.8507105293244657,
+   "iterations": [
+    34,
+    39
+   ],
+   "warning": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "dataset": "jakartaresearch/indonews",
+  "n_train": 6127,
+  "n_eval": 2627,
+  "tokens_eval": {
+   "indobert": {
+    "n": 2627,
+    "median_tokens": 228.0,
+    "over_64": 2428,
+    "over_256": 974
+   },
+   "xlmr": {
+    "n": 2627,
+    "median_tokens": 255.0,
+    "over_64": 2440,
+    "over_256": 1302
+   }
+  },
+  "tokens_train": {
+   "indobert": {
+    "n": 6127,
+    "median_tokens": 228.0,
+    "over_64": 5635,
+    "over_256": 2294
+   },
+   "xlmr": {
+    "n": 6127,
+    "median_tokens": 253.0,
+    "over_64": 5665,
+    "over_256": 2987
+   }
+  },
+  "features": {
+   "empty_eval": 0,
+   "empty_train": 0,
+   "zero_vector_eval": 0,
+   "exact": 84,
+   "exact_zero_vector": 0,
+   "exact_empty": 0,
+   "labels_of_empty_train": 0
+  },
+  "ties_0.99": {
+   "items": 89,
+   "tied": 82,
+   "first_same": 9,
+   "any_same": 89,
+   "all_same": 8
+  },
+  "clusters": {
+   "exact": 2546,
+   "near": 2530,
+   "largest_exact": 81,
+   "largest_near": 81,
+   "singletons": 2515
+  },
+  "classes": {
+   "train": [
+    1339,
+    2063,
+    2017,
+    130,
+    578
+   ],
+   "train_twins": [
+    49,
+    52,
+    149,
+    1,
+    6
+   ],
+   "eval": [
+    542,
+    923,
+    880,
+    70,
+    212
+   ],
+   "eval_near": [
+    32,
+    20,
+    73,
+    1,
+    4
+   ]
+  },
+  "length_train_median": {
+   "twins": 239.0,
+   "others": 1160.5
+  },
+  "fit": {
+   "f1": 0.9153977111710679,
+   "f1_free": 0.9123604368167666,
+   "iterations": [
+    68,
+    35
+   ],
+   "warning": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "dataset": "intanm/indonesian-financial-topic-classification-dataset",
+  "n_train": 11893,
+  "n_eval": 5097,
+  "tokens_eval": {
+   "indobert": {
+    "n": 5097,
+    "median_tokens": 24.0,
+    "over_64": 54,
+    "over_256": 0
+   },
+   "xlmr": {
+    "n": 5097,
+    "median_tokens": 27.0,
+    "over_64": 94,
+    "over_256": 0
+   }
+  },
+  "tokens_train": {
+   "indobert": {
+    "n": 11893,
+    "median_tokens": 23.0,
+    "over_64": 123,
+    "over_256": 0
+   },
+   "xlmr": {
+    "n": 11893,
+    "median_tokens": 27.0,
+    "over_64": 224,
+    "over_256": 0
+   }
+  },
+  "features": {
+   "empty_eval": 0,
+   "empty_train": 1,
+   "zero_vector_eval": 1,
+   "exact": 699,
+   "exact_zero_vector": 0,
+   "exact_empty": 0,
+   "labels_of_empty_train": 1
+  },
+  "ties_0.99": {
+   "items": 719,
+   "tied": 223,
+   "first_same": 713,
+   "any_same": 713,
+   "all_same": 713
+  },
+  "clusters": {
+   "exact": 4878,
+   "near": 4828,
+   "largest_exact": 23,
+   "largest_near": 23,
+   "singletons": 4615
+  },
+  "classes": {
+   "train": [
+    190,
+    590,
+    49,
+    32,
+    360,
+    322,
+    1279,
+    345,
+    650,
+    343,
+    1493,
+    575,
+    2474,
+    214,
+    242,
+    695,
+    385,
+    435,
+    111,
+    1109
+   ],
+   "train_twins": [
+    2,
+    90,
+    8,
+    3,
+    21,
+    7,
+    205,
+    29,
+    88,
+    12,
+    84,
+    20,
+    151,
+    49,
+    7,
+    11,
+    42,
+    15,
+    12,
+    192
+   ],
+   "eval": [
+    65,
+    247,
+    20,
+    12,
+    127,
+    149,
+    543,
+    156,
+    335,
+    152,
+    625,
+    248,
+    1071,
+    107,
+    117,
+    292,
+    139,
+    189,
+    55,
+    448
+   ],
+   "eval_near": [
+    2,
+    75,
+    3,
+    3,
+    19,
+    8,
+    181,
+    21,
+    74,
+    11,
+    42,
+    16,
+    128,
+    37,
+    3,
+    7,
+    41,
+    14,
+    9,
+    145
+   ]
+  },
+  "length_train_median": {
+   "twins": 128.0,
+   "others": 99.0
+  },
+  "fit": {
+   "f1": 0.7952495877517128,
+   "f1_free": 0.7143782935946573,
+   "iterations": [
+    110,
+    98
+   ],
+   "warning": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "dataset": "muhammadravi251001/tydiqaid-nli",
+  "n_train": 9694,
+  "n_eval": 1710,
+  "tokens_eval": {
+   "indobert": {
+    "n": 1710,
+    "median_tokens": 111.0,
+    "over_64": 1509,
+    "over_256": 100,
+    "second_field_lost": 1376,
+    "second_field_cut": 133,
+    "pair_over_256": 100
+   },
+   "xlmr": {
+    "n": 1710,
+    "median_tokens": 124.0,
+    "over_64": 1587,
+    "over_256": 121,
+    "second_field_lost": 1482,
+    "second_field_cut": 105,
+    "pair_over_256": 120
+   }
+  },
+  "tokens_train": {
+   "indobert": {
+    "n": 9694,
+    "median_tokens": 113.0,
+    "over_64": 8485,
+    "over_256": 470,
+    "second_field_lost": 7776,
+    "second_field_cut": 709,
+    "pair_over_256": 470
+   },
+   "xlmr": {
+    "n": 9694,
+    "median_tokens": 127.0,
+    "over_64": 8923,
+    "over_256": 655,
+    "second_field_lost": 8294,
+    "second_field_cut": 629,
+    "pair_over_256": 632
+   }
+  },
+  "features": {
+   "empty_eval": 0,
+   "empty_train": 0,
+   "zero_vector_eval": 0,
+   "exact": 62,
+   "exact_zero_vector": 0,
+   "exact_empty": 0,
+   "labels_of_empty_train": 0
+  },
+  "ties_0.99": {
+   "items": 346,
+   "tied": 85,
+   "first_same": 294,
+   "any_same": 325,
+   "all_same": 263
+  },
+  "clusters": {
+   "exact": 1570,
+   "near": 803,
+   "largest_exact": 2,
+   "largest_near": 10,
+   "singletons": 0
+  },
+  "classes": {
+   "train": [
+    4847,
+    4847
+   ],
+   "train_twins": [
+    596,
+    596
+   ],
+   "eval": [
+    855,
+    855
+   ],
+   "eval_near": [
+    305,
+    305
+   ]
+  },
+  "length_train_median": {
+   "twins": 531.5,
+   "others": 538.0
+  },
+  "fit": {
+   "f1": 0.6332127894020777,
+   "f1_free": 0.5952280613417691,
+   "iterations": [
+    22,
+    21
+   ],
+   "warning": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "dataset": "KidzRizal/twitter-sentiment-analysis",
+  "n_train": 8030,
+  "n_eval": 2008,
+  "tokens_eval": {
+   "indobert": {
+    "n": 2008,
+    "median_tokens": 45.0,
+    "over_64": 391,
+    "over_256": 6
+   },
+   "xlmr": {
+    "n": 2008,
+    "median_tokens": 52.0,
+    "over_64": 670,
+    "over_256": 9
+   }
+  },
+  "tokens_train": {
+   "indobert": {
+    "n": 8030,
+    "median_tokens": 45.0,
+    "over_64": 1580,
+    "over_256": 22
+   },
+   "xlmr": {
+    "n": 8030,
+    "median_tokens": 53.0,
+    "over_64": 2724,
+    "over_256": 31
+   }
+  },
+  "features": {
+   "empty_eval": 0,
+   "empty_train": 0,
+   "zero_vector_eval": 0,
+   "exact": 165,
+   "exact_zero_vector": 0,
+   "exact_empty": 0,
+   "labels_of_empty_train": 0
+  },
+  "ties_0.99": {
+   "items": 198,
+   "tied": 120,
+   "first_same": 197,
+   "any_same": 197,
+   "all_same": 183
+  },
+  "clusters": {
+   "exact": 1958,
+   "near": 1908,
+   "largest_exact": 5,
+   "largest_near": 12,
+   "singletons": 1855
+  },
+  "classes": {
+   "train": [
+    2510,
+    2622,
+    2898
+   ],
+   "train_twins": [
+    47,
+    256,
+    310
+   ],
+   "eval": [
+    628,
+    656,
+    724
+   ],
+   "eval_near": [
+    22,
+    115,
+    125
+   ]
+  },
+  "length_train_median": {
+   "twins": 135.0,
+   "others": 165.0
+  },
+  "fit": {
+   "f1": 0.7465864833823025,
+   "f1_free": 0.730865864900208,
+   "iterations": [
+    44,
+    62
+   ],
+   "warning": [
+    false,
+    false
+   ]
+  }
+ },
+ {
+  "dataset": "DGurgurov/indonesian_sa",
+  "n_train": 7926,
+  "n_eval": 2266,
+  "tokens_eval": {
+   "indobert": {
+    "n": 2266,
+    "median_tokens": 35.0,
+    "over_64": 409,
+    "over_256": 0
+   },
+   "xlmr": {
+    "n": 2266,
+    "median_tokens": 42.0,
+    "over_64": 601,
+    "over_256": 0
+   }
+  },
+  "tokens_train": {
+   "indobert": {
+    "n": 7926,
+    "median_tokens": 35.0,
+    "over_64": 1466,
+    "over_256": 0
+   },
+   "xlmr": {
+    "n": 7926,
+    "median_tokens": 43.0,
+    "over_64": 2197,
+    "over_256": 0
+   }
+  },
+  "features": {
+   "empty_eval": 0,
+   "empty_train": 0,
+   "zero_vector_eval": 0,
+   "exact": 0,
+   "exact_zero_vector": 0,
+   "exact_empty": 0,
+   "labels_of_empty_train": 0
+  },
+  "ties_0.99": {},
+  "clusters": {
+   "exact": 2266,
+   "near": 2263,
+   "largest_exact": 1,
+   "largest_near": 2,
+   "singletons": 2260
+  },
+  "classes": {
+   "train": [
+    2797,
+    5129
+   ],
+   "train_twins": [
+    19,
+    17
+   ],
+   "eval": [
+    799,
+    1467
+   ],
+   "eval_near": [
+    18,
+    18
+   ]
+  },
+  "length_train_median": {
+   "twins": 10.0,
+   "others": 167.0
+  },
+  "fit": {
+   "f1": 0.9052347876924252,
+   "f1_free": 0.9135726070839315,
+   "iterations": [
+    29,
+    32
+   ],
+   "warning": [
+    false,
+    false
+   ]
+  },
+  "f1_original": 0.9052347876924252,
+  "n_near": 36,
+  "n_twins": 36,
+  "exact_cluster": {
+   "groups": 2266,
+   "max_group": 1,
+   "non_singleton_rows": 0,
+   "removal": {
+    "mean": 0.013822832900867275,
+    "ci": [
+     0.009166365505304239,
+     0.018832459791141523
+    ],
+    "resamples": 2000
+   },
+   "fixed": {
+    "mean": 0.008313658985366897,
+    "ci": [
+     0.0029331051477665487,
+     0.013858852954162539
+    ],
+    "resamples": 2000
+   }
+  },
+  "near_cluster": {
+   "groups": 2263,
+   "max_group": 2,
+   "non_singleton_rows": 6,
+   "removal": {
+    "mean": 0.013960275105466637,
+    "ci": [
+     0.009374361718407975,
+     0.018971246766666734
+    ],
+    "resamples": 2000
+   },
+   "fixed": {
+    "mean": 0.008308477231198914,
+    "ci": [
+     0.003021620130615538,
+     0.013676607989364615
+    ],
+    "resamples": 2000
+   }
+  }
+ }
+]
