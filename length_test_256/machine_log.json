@@ -1,0 +1,122 @@
+[
+ {
+  "mesin": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "mulai_unix": 1798356509,
+  "menit": 28.1,
+  "pelatihan_baru": [
+   "tydiqaid-nli_indobert_free_1.npz",
+   "tydiqaid-nli_indobert_full_1.npz",
+   "tydiqaid-nli_tfidf_free_1.npz",
+   "tydiqaid-nli_tfidf_full_1.npz",
+   "tydiqaid-nli_xlmr_free_1.npz",
+   "tydiqaid-nli_xlmr_full_1.npz"
+  ]
+ },
+ {
+  "mesin": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "mulai_unix": 1798358196,
+  "menit": 27.6,
+  "pelatihan_baru": [
+   "tydiqaid-nli_indobert_free_2.npz",
+   "tydiqaid-nli_indobert_full_2.npz",
+   "tydiqaid-nli_tfidf_free_2.npz",
+   "tydiqaid-nli_tfidf_full_2.npz",
+   "tydiqaid-nli_xlmr_free_2.npz",
+   "tydiqaid-nli_xlmr_full_2.npz"
+  ]
+ },
+ {
+  "mesin": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "mulai_unix": 1798359856,
+  "menit": 27.5,
+  "pelatihan_baru": [
+   "tydiqaid-nli_indobert_free_3.npz",
+   "tydiqaid-nli_indobert_full_3.npz",
+   "tydiqaid-nli_tfidf_free_3.npz",
+   "tydiqaid-nli_tfidf_full_3.npz",
+   "tydiqaid-nli_xlmr_free_3.npz",
+   "tydiqaid-nli_xlmr_full_3.npz"
+  ]
+ },
+ {
+  "mesin": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "mulai_unix": 1798361511,
+  "menit": 30.9,
+  "pelatihan_baru": [
+   "indonews_indobert_free_1.npz",
+   "indonews_indobert_full_1.npz",
+   "indonews_tfidf_free_1.npz",
+   "indonews_tfidf_full_1.npz",
+   "indonews_xlmr_free_1.npz",
+   "indonews_xlmr_full_1.npz"
+  ]
+ },
+ {
+  "mesin": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "mulai_unix": 1798363370,
+  "menit": 30.9,
+  "pelatihan_baru": [
+   "indonews_indobert_free_2.npz",
+   "indonews_indobert_full_2.npz",
+   "indonews_tfidf_free_2.npz",
+   "indonews_tfidf_full_2.npz",
+   "indonews_xlmr_free_2.npz",
+   "indonews_xlmr_full_2.npz"
+  ]
+ },
+ {
+  "mesin": {
+   "gpu": "Tesla T4",
+   "python": "3.13.18",
+   "torch": "2.14.1+cu130",
+   "transformers": "5.20.2",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  },
+  "mulai_unix": 1798442490,
+  "menit": 30.5,
+  "pelatihan_baru": [
+   "indonews_indobert_free_3.npz",
+   "indonews_indobert_full_3.npz",
+   "indonews_tfidf_free_3.npz",
+   "indonews_tfidf_full_3.npz",
+   "indonews_xlmr_free_3.npz",
+   "indonews_xlmr_full_3.npz"
+  ]
+ }
+]
