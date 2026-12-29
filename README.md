@@ -25,6 +25,8 @@ No source dataset text is redistributed. The datasets are public on the Hugging 
     python code/validate.py            # five-dataset pinned refit and cluster bootstrap
     python code/run_matched_bert.py --help
 
+The three GPU test scripts (`controlled_test/uji_topik_keuangan.py`, `controlled_test_twitter/uji_twitter.py` and `length_test_256/uji_panjang.py`) download `validate.py` and `specs.json` from commit `954b6f6e` of this repository, which is no longer part of a branch. If that download fails, set `PIN` in the script to `c5a4a6b8a1ff4322c5028afe9e3ce4c177a23bcb`. The two files there, and those in `code/`, are identical, and the scripts check their SHA-256 before use. The scripts themselves are kept as run.
+
 Check each dataset's licence before reusing its text. SNLI-ID (`genta-tech/snli_indo`) is tagged CC BY 4.0 on the hub, but its card states that it is a translation of SNLI, which is CC BY-SA 4.0; treat CC BY-SA 4.0 as the applicable licence (see `online_resource_1/source_licence_recheck.csv`). This is a note on metadata, not legal advice.
 
 ## Licence
